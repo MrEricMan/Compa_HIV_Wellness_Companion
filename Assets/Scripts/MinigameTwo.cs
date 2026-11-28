@@ -1,27 +1,33 @@
-
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.EventSystems;
 using TMPro;
 
-public class HandScript : MonoBehaviour
+public class MinigameTwo : MonoBehaviour, IPointerDownHandler, IDragHandler, IPointerUpHandler
 {
     [Header("References")]
     [SerializeField] private RectTransform hand;
     [SerializeField] private RectTransform dial;
     [SerializeField] private GameObject volumePanel;
+    [SerializeField] private GameObject placeholderScreen;
     public Slider slider;
     public Image fill;
     
     [Header("Audio")]
     [SerializeField] private AudioSource audioSource;
     [SerializeField] private TMP_Text volumeText;
-    [SerializeField] private float targetVolume = 1f;
+    [SerializeField] private float targetVolume = 160f;
     [SerializeField] private float volumeIncreaseSpeed = 0.1f;
     [SerializeField] private float volumeDecreaseSpeed = 0.05f;
 
     private bool volumeUp = false;
     private bool dialHeld = false;
+
+    [Header("Touch Pad")]
+    [SerializeField] private float volumePerPixel = 0.002f;
+    public bool clampDirection = false;
+    public float allowedDirection = -1f;
 
     [Header("Duration")]
     [SerializeField] private float totalDuration = 60f;
@@ -55,11 +61,10 @@ public class HandScript : MonoBehaviour
     }
 
     public void StartGame()
-    {
-        Debug.Log("[HandScript] StartGame called!");
-        
-        if (startButton != null) 
+    {        
+        if (startButton != null && placeholderScreen != null) 
         {
+            placeholderScreen.gameObject.SetActive(false);
             startButton.gameObject.SetActive(false);
             volumePanel.SetActive(true);
         }
@@ -73,6 +78,7 @@ public class HandScript : MonoBehaviour
         timeRemaining = totalDuration;
         gameRunning = true;
 
+        UpdateVolumeUI();
         StartHandPrompt();
     }
 
@@ -80,6 +86,29 @@ public class HandScript : MonoBehaviour
     {
         gameRunning = false;
         StopHandPrompt();
+        audioSource.Stop();
+    }
+    
+    #endregion
+    #region Touch Pad
+
+    public void OnPointerDown(PointerEventData eventData)
+    {
+        
+    }
+
+    public void OnDrag(PointerEventData eventData)
+    {
+        if (!gameRunning || audioSource == null) {return;}
+        
+        float volumeChange = eventData.delta.x * volumePerPixel;
+        audioSource.volume = Mathf.Clamp01(audioSource.volume + volumeChange);
+        UpdateVolumeUI();
+    }
+
+    public void OnPointerUp(PointerEventData eventData)
+    {
+        
     }
 
     #endregion
@@ -102,13 +131,15 @@ public class HandScript : MonoBehaviour
 
     private void UpdateVolumeUI()
     {
-        if (volumeText != null && audioSource != null)
-        {
-            volumeText.text = Mathf.RoundToInt(audioSource.volume * 100f).ToString();
-        }
+        if (audioSource == null) {return;}
+
+        float volumeValue = audioSource.volume * 160f;
+
+        if (volumeText != null) {volumeText.text = Mathf.RoundToInt(volumeValue).ToString();}
+        if (slider != null) {slider.value = volumeValue;}
     }
 
-    private void UpdateVolume()
+     private void UpdateVolume()
     {
         if (audioSource == null) return;
 
@@ -127,7 +158,7 @@ public class HandScript : MonoBehaviour
         }
     }
 
-    public void OnDialPress()
+     public void OnDialPress()
     {
         dialHeld = true;
     }
@@ -146,7 +177,7 @@ public class HandScript : MonoBehaviour
         }
     }
     
-
+    
     #endregion
 
     #region Hand Movement
@@ -184,20 +215,13 @@ public class HandScript : MonoBehaviour
             hand.gameObject.SetActive(true);
 
             yield return StartCoroutine(MoveHand(buttonPosition, hiddenPosition, slideDuration));
-
             volumeUp = true;
-            yield return new WaitForSeconds(3f);
 
+            yield return new WaitForSeconds(3f);
             volumeUp = false;
             yield return StartCoroutine(MoveHand(hiddenPosition, buttonPosition, slideDuration));
 
             hand.gameObject.SetActive(false);
-
-            //Debug.Log("Hidden Position: " + hiddenPosition);
-            //Debug.Log("Dial Local Position: " + dialLocalPosition);
-            //Debug.Log("Button Position: " + buttonPosition);
-            //Debug.Log("Hand Pivot: " + hand.pivot);
-            //Debug.Log("Hand Size: " + hand.rect.size);
         }
 
         hand.gameObject.SetActive(false);
@@ -219,12 +243,7 @@ public class HandScript : MonoBehaviour
 
             yield return null;
         }
-
         hand.anchoredPosition = end;
-
-        Debug.Log("Final Hand Position: " + hand.anchoredPosition);
-        Debug.Log("Expected Position: " + buttonPosition);
     }
     #endregion
 }
-
