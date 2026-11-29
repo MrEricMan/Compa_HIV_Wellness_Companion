@@ -1991,7 +1991,7 @@ MonoBehaviour:
   youBubbleColor: {r: 0.18431373, g: 0.30980393, b: 0.33333334, a: 1}
   youTextColor: {r: 0.91764706, g: 0.87058824, b: 0.78431374, a: 1}
   charsPerSecond: 45
-  mapScene: APTCenterScene
+  mapScene: LobbyScene
   stage1Lines:
   - speaker: Jamii
     text: "One of my relatives keeps using HIV and AIDS like they mean the same thing.

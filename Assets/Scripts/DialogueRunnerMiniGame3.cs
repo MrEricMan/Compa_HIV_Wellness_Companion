@@ -134,6 +134,7 @@ public class DialogueRunnerMiniGame3 : MonoBehaviour
     void FinishMinigame()
     {
         //SceneManager.LoadScene(mapScene);
+        GameProgressManager.Instance?.RecordWin("JamiiInvited");
         StartCoroutine(ShowInfoPanel());
     
     }
