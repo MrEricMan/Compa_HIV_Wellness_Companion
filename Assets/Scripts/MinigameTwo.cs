@@ -4,7 +4,7 @@ using UnityEngine.UI;
 using UnityEngine.EventSystems;
 using TMPro;
 
-public class MinigameTwo : MonoBehaviour, IPointerDownHandler, IDragHandler, IPointerUpHandler
+public class MinigameTwo : MonoBehaviour
 {
     [Header("References")]
     [SerializeField] private RectTransform hand;
@@ -12,26 +12,27 @@ public class MinigameTwo : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
     [SerializeField] private GameObject volumePanel;
     [SerializeField] private GameObject placeholderScreen;
     public Slider slider;
-    public Image fill;
     
     [Header("Audio")]
     [SerializeField] private AudioSource audioSource;
     [SerializeField] private TMP_Text volumeText;
     [SerializeField] private float targetVolume = 160f;
     [SerializeField] private float volumeIncreaseSpeed = 0.1f;
-    [SerializeField] private float volumeDecreaseSpeed = 0.05f;
 
     private bool volumeUp = false;
-    private bool dialHeld = false;
-
-    [Header("Touch Pad")]
-    [SerializeField] private float volumePerPixel = 0.002f;
-    public bool clampDirection = false;
-    public float allowedDirection = -1f;
 
     [Header("Duration")]
     [SerializeField] private float totalDuration = 60f;
     private float timeRemaining;
+
+    [Header("High Volume Warning")]
+    [SerializeField] private TMP_Text timerTextPLACEHOLDER;
+    [SerializeField] private float volumeThreshold = 80f;
+    [SerializeField] private float lowVolumeThreshold = 60f;
+    [SerializeField] private float volumeWarningTime = 10f;
+
+    private float volumeWarningTimer = 0f;
+    private bool volumeWarningPrinted = false;
 
     [Header("Random Timing")]
     [SerializeField] private TMP_Text timerText;
@@ -40,10 +41,11 @@ public class MinigameTwo : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
 
     [Header("Animation")]
     [SerializeField] private float slideDuration = 2f;
-    [SerializeField] private Vector2 handOffset = new Vector2(30f, -20f);
 
     [Header("Screen Temp")]
     [SerializeField] private Button startButton;
+    [SerializeField] private GameObject winScreen;
+    [SerializeField] private GameObject gameOverScreen;
 
     private Vector2 hiddenPosition;
     private Vector2 buttonPosition;
@@ -62,6 +64,9 @@ public class MinigameTwo : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
 
     public void StartGame()
     {        
+        if (winScreen != null) {winScreen.SetActive(false);}
+        if (gameOverScreen != null) {gameOverScreen.SetActive(false);}
+
         if (startButton != null && placeholderScreen != null) 
         {
             placeholderScreen.gameObject.SetActive(false);
@@ -82,33 +87,16 @@ public class MinigameTwo : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
         StartHandPrompt();
     }
 
-    private void EndGame()
+    private void EndGame(bool won)
     {
+        if (!gameRunning) {return;}
         gameRunning = false;
+
         StopHandPrompt();
-        audioSource.Stop();
-    }
-    
-    #endregion
-    #region Touch Pad
 
-    public void OnPointerDown(PointerEventData eventData)
-    {
-        
-    }
-
-    public void OnDrag(PointerEventData eventData)
-    {
-        if (!gameRunning || audioSource == null) {return;}
-        
-        float volumeChange = eventData.delta.x * volumePerPixel;
-        audioSource.volume = Mathf.Clamp01(audioSource.volume + volumeChange);
-        UpdateVolumeUI();
-    }
-
-    public void OnPointerUp(PointerEventData eventData)
-    {
-        
+        if (audioSource != null) {audioSource.Stop();}
+        if (winScreen != null) {winScreen.SetActive(won);}
+        if (gameOverScreen != null) {gameOverScreen.SetActive(!won);}
     }
 
     #endregion
@@ -122,11 +110,68 @@ public class MinigameTwo : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
         timeRemaining = Mathf.Max(0f, timeRemaining);
 
         UpdateTimerUI();
-        UpdateVolume();
         UpdateVolumeUI();
         IncreaseVolume();
 
-        if (timeRemaining <= 0f) {EndGame();}
+        CheckHighVolume();
+
+        if (timeRemaining <= 0f) {EndGame(true);}
+    }
+
+    private void CheckHighVolume()
+    {
+        if (audioSource == null) {return;}
+
+        float displayedVolume = audioSource.volume * 160f;
+
+        bool volumeTooHigh = displayedVolume > volumeThreshold;
+        bool volumeTooLow = displayedVolume < lowVolumeThreshold;
+
+        if (volumeTooHigh || volumeTooLow)
+        {
+            volumeWarningTimer += Time.deltaTime;
+
+            if (timerTextPLACEHOLDER != null)
+            {
+                float remainingTime = Mathf.Max(0f, volumeWarningTime - volumeWarningTimer);
+                timerTextPLACEHOLDER.text = remainingTime.ToString("F1");
+            }
+
+            // Print warning after 10 seconds
+            if (volumeWarningTimer >= volumeWarningTime && !volumeWarningPrinted)
+            {
+                if (volumeTooHigh)
+                {
+                    Debug.Log("WARNING: Volume has been above 80 for 10 seconds!");
+                }
+                else if (volumeTooLow)
+                {
+                    Debug.Log("WARNING: Volume has been below 60 for 10 seconds!");
+                }
+
+                volumeWarningPrinted = true;
+
+                EndGame(false);
+                return;
+            }
+        }
+        else
+        {
+            // Volume is between 60 and 80, so reset everything
+            volumeWarningTimer = 0f;
+            volumeWarningPrinted = false;
+
+            if (timerTextPLACEHOLDER != null) {timerTextPLACEHOLDER.text = "";}
+        }
+    }
+
+    private void IncreaseVolume()
+    {
+        if (volumeUp && audioSource != null)
+        {
+            audioSource.volume = Mathf.MoveTowards(audioSource.volume, targetVolume, volumeIncreaseSpeed * Time.deltaTime);
+            if (audioSource.volume >= targetVolume) {volumeUp = false;}
+        }
     }
 
     private void UpdateVolumeUI()
@@ -139,16 +184,6 @@ public class MinigameTwo : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
         if (slider != null) {slider.value = volumeValue;}
     }
 
-     private void UpdateVolume()
-    {
-        if (audioSource == null) return;
-
-        if (dialHeld) {audioSource.volume = Mathf.MoveTowards(audioSource.volume, 0f, volumeDecreaseSpeed * Time.deltaTime);}
-        else if (volumeUp){audioSource.volume = Mathf.MoveTowards(audioSource.volume, targetVolume, volumeIncreaseSpeed * Time.deltaTime);}
-
-        if (audioSource.volume >= targetVolume) {volumeUp = false;}
-    }
-
     private void UpdateTimerUI()
     {
         if (timerText != null)
@@ -158,23 +193,18 @@ public class MinigameTwo : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
         }
     }
 
-     public void OnDialPress()
+    public void OnDialPress()
     {
-        dialHeld = true;
+        if (!gameRunning || audioSource == null) {return;}
+
+        audioSource.volume = Mathf.Clamp01(audioSource.volume - 0.01f);
+
+        UpdateVolumeUI();
     }
 
     public void OnDialRelease()
     {
-        dialHeld = false;
-    }
-
-    private void IncreaseVolume()
-    {
-        if (volumeUp && audioSource != null)
-        {
-            audioSource.volume = Mathf.MoveTowards(audioSource.volume, targetVolume, volumeIncreaseSpeed * Time.deltaTime);
-            if (audioSource.volume >= targetVolume) {volumeUp = false;}
-        }
+        
     }
     
     
