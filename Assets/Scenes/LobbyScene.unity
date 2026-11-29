@@ -2046,6 +2046,53 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7920089359840848261, guid: 1af56191593e53a42a5115e1423eb4ea, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8251518222009277006, guid: 1af56191593e53a42a5115e1423eb4ea, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8251518222009277006, guid: 1af56191593e53a42a5115e1423eb4ea, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8251518222009277006, guid: 1af56191593e53a42a5115e1423eb4ea, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8251518222009277006, guid: 1af56191593e53a42a5115e1423eb4ea, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840083932332183983, guid: 1af56191593e53a42a5115e1423eb4ea, type: 3}
+      propertyPath: requiredIds.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840083932332183983, guid: 1af56191593e53a42a5115e1423eb4ea, type: 3}
+      propertyPath: 'requiredIds.Array.data[0]'
+      value: BubblePopTrain
+      objectReference: {fileID: 0}
+    - target: {fileID: 8840083932332183983, guid: 1af56191593e53a42a5115e1423eb4ea, type: 3}
+      propertyPath: 'requiredIds.Array.data[1]'
+      value: JamiiInvited
+      objectReference: {fileID: 0}
+    - target: {fileID: 9151349259484689465, guid: 1af56191593e53a42a5115e1423eb4ea, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9151349259484689465, guid: 1af56191593e53a42a5115e1423eb4ea, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9151349259484689465, guid: 1af56191593e53a42a5115e1423eb4ea, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9151349259484689465, guid: 1af56191593e53a42a5115e1423eb4ea, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
     - target: {fileID: 8058258107590428076, guid: e76d13f1a9464d84ab86c907f42eb62c, type: 3}
       propertyPath: m_Name
       value: tapImage
