@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4697b14b6f7e92c43959d11e7ab517e3, type: 3}
+  m_Name: Paco
+  m_EditorClassIdentifier: Assembly-CSharp::ResidentDefinition
+  _id: PacoInvited
+  _activityDay: 5
+  _roomScene: PacoRoom
+  _gameScene: MiniGameFive
+  _nameEnglish: Paco
+  _nameSpanish: Paco
+  _foodEnglish: Arepas
+  _foodSpanish: Arepas
+  _npcSprite: {fileID: 21300000, guid: 4fcb7f51dbcec464eb61bf2ee09dc167, type: 3}
+  _foodSprite: {fileID: 21300000, guid: 56c9f8b097586644b92468b6dd7aa5ff, type: 3}

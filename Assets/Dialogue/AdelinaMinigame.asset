@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1ffbacc89871cf408c9c8bd143af4c6, type: 3}
+  m_Name: AdelinaMinigame
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueMinigameData
+  _beats:
+  - isPlayer: 1
+    atCompa: 0
+    english: Hi, Abue Lili. How have you been?
+    spanish: "Hola, Abue Lili. \xBFC\xF3mo has estado?"
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 0
+    atCompa: 0
+    english: "Oh, keeping busy, sweetheart. Though there\u2019s only so much cleaning
+      you can do before you have to admit the apartment is clean."
+    spanish: "Ay, aqu\xED, manteni\xE9ndome ocupada, cari\xF1o. Aunque llega un momento
+      en que ya no hay mucho que limpiar y tienes que aceptar que el departamento
+      ya est\xE1 limpio."
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 1
+    atCompa: 0
+    english: Would you like some company?
+    spanish: "\xBFTe gustar\xEDa tener un poco de compa\xF1\xEDa?"
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 0
+    atCompa: 0
+    english: "I\u2019d like that."
+    spanish: "Me encantar\xEDa."
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 0
+    atCompa: 0
+    english: "Can I tell you something? I\u2019ve been feeling lonely lately. My
+      daughter and I haven\u2019t been talking much."
+    spanish: "\xBFTe puedo contar algo? \xDAltimamente me he sentido un poco sola.
+      Mi hija y yo casi no hemos hablado."
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 1
+    atCompa: 0
+    english: Is there anything that happened between you two?
+    spanish: "\xBFPas\xF3 algo entre ustedes?"
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 0
+    atCompa: 0
+    english: "The last time she visited, she tried to talk to me about my grandson\u2019s
+      HIV. I didn\u2019t understand much, and I started asking question after question."
+    spanish: "La \xFAltima vez que vino a visitarme, intent\xF3 hablar conmigo sobre
+      el VIH de mi nieto. No entend\xEDa mucho del tema y empec\xE9 a hacerle una
+      pregunta tras otra."
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 0
+    atCompa: 0
+    english: "She got quiet. Before she left, she said, \u2018Mom, I just need you
+      to listen.\u2019 I keep thinking about that."
+    spanish: "Se qued\xF3 callada. Antes de irse, me dijo: \u2018Mam\xE1, solo necesito
+      que me escuches\u2019. No he dejado de pensar en eso."
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 1
+    atCompa: 0
+    english: Have you talked to her about it since?
+    spanish: "\xBFHas vuelto a hablar con ella sobre eso?"
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 0
+    atCompa: 0
+    english: "No. I pick up the phone, then worry I\u2019ll upset her again. So I
+      tell myself I\u2019ll call tomorrow. There\u2019s been a lot of tomorrows."
+    spanish: "No. Tomo el tel\xE9fono, pero luego me preocupa volver a hacerla sentir
+      mal. As\xED que me digo que la llamar\xE9 ma\xF1ana. Ya han pasado muchos ma\xF1anas."
+    actionEnglish: 
+    actionSpanish: 
+    choices:
+    - english: You could start by telling her you miss her.
+      spanish: "Podr\xEDas empezar dici\xE9ndole que la extra\xF1as."
+    - english: "Maybe tell her you\u2019re ready to listen."
+      spanish: "Quiz\xE1s podr\xEDas decirle que est\xE1s lista para escucharla."
+    - english: "Would you like to practice what you\u2019d say?"
+      spanish: "\xBFTe gustar\xEDa practicar lo que le dir\xEDas?"
+  - isPlayer: 0
+    atCompa: 0
+    english: "Maybe\u2026\u2018Mija, I\u2019m sorry I didn\u2019t listen. I miss
+      you. How have you been?\u2019"
+    spanish: "Quiz\xE1s\u2026 \u2018Mija, perd\xF3name por no haberte escuchado.
+      Te extra\xF1o. \xBFC\xF3mo has estado?\u2019"
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 1
+    atCompa: 0
+    english: How does that feel?
+    spanish: "\xBFC\xF3mo te sientes al decirlo?"
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 0
+    atCompa: 0
+    english: "Like something I can actually say. I think I\u2019ve been waiting until
+      I know all the answers."
+    spanish: "Como algo que de verdad podr\xEDa decir. Creo que he estado esperando
+      hasta saber todas las respuestas."
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 0
+    atCompa: 0
+    english: "Thank you for sitting with me, sweetheart. I think I\u2019ll give her
+      a call."
+    spanish: "Gracias por acompa\xF1arme un ratito, cari\xF1o. Creo que voy a llamarla."
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 1
+    atCompa: 0
+    english: "We\u2019re also having a potluck with the neighbors. Would you like
+      to join us?"
+    spanish: "Tambi\xE9n estamos organizando un convivio con los vecinos. \xBFTe
+      gustar\xEDa acompa\xF1arnos?"
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 0
+    atCompa: 0
+    english: "I\u2019d like that. I\u2019ll bring my pozole. My grandkids always
+      ask for it. It\u2019ll be nice to have people around the table again."
+    spanish: "Me encantar\xEDa. Voy a llevar mi pozole. Mis nietos siempre me lo
+      piden. Me dar\xE1 mucho gusto volver a tener gente reunida alrededor de la
+      mesa."
+    actionEnglish: 
+    actionSpanish: 
+    choices: []

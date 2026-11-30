@@ -67,10 +67,13 @@ public class HandScript : MonoBehaviour
         StartHandPrompt();
     }
 
+    public event System.Action Completed;
+
     private void EndGame()
     {
         gameRunning = false;
         StopHandPrompt();
+        Completed?.Invoke();
     }
 
     #endregion

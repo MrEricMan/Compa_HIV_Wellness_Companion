@@ -649,9 +649,9 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 100, y: -25}
-  m_SizeDelta: {x: 200, y: 50}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 24, y: -14}
+  m_SizeDelta: {x: 312, y: 24}
+  m_Pivot: {x: 0, y: 1}
 --- !u!114 &208034825
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -666,7 +666,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -682,7 +682,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+  m_fontColor: {r: 0.91764706, g: 0.87058824, b: 0.78431374, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -699,8 +699,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 19.4
-  m_fontSizeBase: 19.4
+  m_fontSize: 18
+  m_fontSizeBase: 18
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -926,11 +926,11 @@ RectTransform:
   - {fileID: 1337802772}
   m_Father: {fileID: 1919763102}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 100, y: 100}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0}
 --- !u!114 &536715948
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -944,14 +944,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: ff24212530fa3304aaada14f7e22cd9a, type: 3}
+  m_Sprite: {fileID: 0}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -977,6 +977,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 453044788073060002, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 453044788073060002, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 453044788073060002, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 453044788073060002, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1162424261616486656, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -1057,9 +1073,105 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1462328075532221339, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1462328075532221339, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1462328075532221339, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1462328075532221339, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2343477662109529510, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
       propertyPath: m_Name
       value: RsvpUI 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3874646997993641137, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3874646997993641137, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3874646997993641137, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3874646997993641137, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4606833923273327710, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4606833923273327710, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4606833923273327710, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4606833923273327710, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7042418261991662957, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7042418261991662957, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7042418261991662957, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7042418261991662957, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7240104987297620004, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7240104987297620004, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7240104987297620004, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7240104987297620004, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7578465941998473205, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7578465941998473205, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7578465941998473205, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7578465941998473205, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1100,11 +1212,11 @@ RectTransform:
   - {fileID: 880257625}
   m_Father: {fileID: 536715947}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0}
-  m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: -60}
-  m_SizeDelta: {x: 450, y: 90}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 1, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -24, y: -40}
+  m_SizeDelta: {x: 360, y: 180}
+  m_Pivot: {x: 1, y: 1}
 --- !u!114 &625855084
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1125,7 +1237,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: 0861f7949c1ba2543b5ca66872bde36e, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1254,7 +1366,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -1271,7 +1383,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+  m_fontColor: {r: 0.91764706, g: 0.87058824, b: 0.78431374, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1288,8 +1400,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 12.6
-  m_fontSizeBase: 12.6
+  m_fontSize: 15
+  m_fontSizeBase: 15
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1327,7 +1439,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 1.2203063, y: 82.6023, z: 592.2013, w: 57.708496}
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 1
@@ -1355,11 +1467,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 625855083}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0.5}
-  m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 475, y: 0}
-  m_SizeDelta: {x: 950, y: 200}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 24, y: -40}
+  m_SizeDelta: {x: 312, y: 103}
+  m_Pivot: {x: 0, y: 1}
 --- !u!1001 &957816967
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1732,6 +1844,7 @@ GameObject:
   - component: {fileID: 960020814}
   - component: {fileID: 960020813}
   - component: {fileID: 960020812}
+  - component: {fileID: 960020816}
   m_Layer: 5
   m_Name: PlayerButton
   m_TagString: Untagged
@@ -1786,7 +1899,120 @@ MonoBehaviour:
     lines:
     - Hey! Thanks for the help yesterday, I''ll be sure to show up at the potluck
       later!
+    spanishLines: []
+  _introductoryDialogueSpanish: 
+  _repeatGreeting: How is it going?
+  _repeatGreetingSpanish: 
+  _minigameInvitationSpanish: "Tengo dificultades para entender la analog\xEDa del
+    \xABtren de la vida\xBB. \xBFCrees que podr\xEDas ayudarme?"
+  _postWinDialogueSpanish: []
   _nextDayScene: LobbyScene
+  _useStructuredDialogue: 1
+  _openingSteps:
+  - isPlayer: 0
+    speakerEnglish: Kai
+    speakerSpanish: 
+    english: "Hello, I\u2019m Kai, a resident in this building. I like creating things
+      and hate loud noises. Maybe we can get along?"
+    spanish: "Hola, soy Kai, Llevo un tiempo viviendo aqu\xED. Nunca te ha visto.
+      Me gusta crear cosas y detesto los ruidos fuertes. \xBFQuiz\xE1s podamos llevarnos
+      bien?"
+    nextStepIsReply: 0
+    actionEnglish: 
+    actionSpanish: 
+  - isPlayer: 0
+    speakerEnglish: Kai
+    speakerSpanish: 
+    english: "I haven\u2019t told anyone about it\u2026 Not that there\u2019s anything
+      to tell, but I\u2019m still getting used to living with HIV\u2026However, I
+      won\u2019t let it bring me down. Could we learn more about it together?"
+    spanish: "No se lo he contado a nadie\u2026 No es que haya mucho que contar,
+      pero todav\xEDa me estoy acostumbrando a vivir con el VIH\u2026 Aun as\xED,
+      no voy a dejar que esto me hunda. \xBFPodr\xEDamos aprender m\xE1s juntos?"
+    nextStepIsReply: 0
+    actionEnglish: "Yeah\u2026 Imagine yourself on a train track."
+    actionSpanish: "S\xED\u2026 Imag\xEDnate en una v\xEDa de tren."
+  - isPlayer: 0
+    speakerEnglish: Kai
+    speakerSpanish: 
+    english: A train track?
+    spanish: "v\xEDa de tren?"
+    nextStepIsReply: 1
+    actionEnglish: 
+    actionSpanish: 
+  - isPlayer: 1
+    speakerEnglish: Kai
+    speakerSpanish: 
+    english: Yeah, the train is the HIV progression.
+    spanish: "S\xED, el tren es la progresi\xF3n del VIH."
+    nextStepIsReply: 1
+    actionEnglish: 
+    actionSpanish: 
+  - isPlayer: 1
+    speakerEnglish: Kai
+    speakerSpanish: 
+    english: The speed corresponds to the Viral Load.
+    spanish: La velocidad corresponde a la carga viral.
+    nextStepIsReply: 1
+    actionEnglish: 
+    actionSpanish: 
+  - isPlayer: 1
+    speakerEnglish: Kai
+    speakerSpanish: 
+    english: The cliff means AIDS.
+    spanish: El precipicio representa el sida.
+    nextStepIsReply: 0
+    actionEnglish: 
+    actionSpanish: 
+  _postWinSteps:
+  - isPlayer: 0
+    speakerEnglish: Kai
+    speakerSpanish: 
+    english: I feel a bit more confident to approach the others. Thank you.
+    spanish: "Me siento un poco m\xE1s seguro para abrir a los dem\xE1s. Gracias"
+    nextStepIsReply: 0
+    actionEnglish: 
+    actionSpanish: 
+  - isPlayer: 0
+    speakerEnglish: Kai
+    speakerSpanish: 
+    english: "You know what, I will go to the Potluck! You should invite Elena; she\u2019s
+      pretty social \u2013 I\u2019m sure she\u2019ll liven the party up more than
+      me\u2026"
+    spanish: "\xBFSabes qu\xE9\u2026? \xA1Ir\xE9 a la comida compartida! Deber\xEDas
+      invitar a Elena; es bastante sociable... Seguro que ella animar\xE1 la fiesta
+      m\xE1s que yo\u2026"
+    nextStepIsReply: 0
+    actionEnglish: 
+    actionSpanish: 
+  _dailySequences:
+  - day: 2
+    steps:
+    - isPlayer: 0
+      speakerEnglish: Kai
+      speakerSpanish: 
+      english: "Since I\u2019ve been invited to the potluck\u2026I have to let you
+        know that I'm not that great at cooking; do you think noodles will suffice?"
+      spanish: "Como me invitastes a la comida compartida\u2026 debo decirte que
+        no se como cocinar; \xBFcrees que con unos fideos estar\xEDa bien?"
+      nextStepIsReply: 0
+      actionEnglish: 
+      actionSpanish: 
+  _speakerText: {fileID: 208034825}
+  _actionText: {fileID: 1367021767}
+  _resident: {fileID: 11400000, guid: 0c719976073cd624085eccaecb0b264e, type: 2}
+  _revisitSteps:
+  - isPlayer: 0
+    speakerEnglish: Kai
+    speakerSpanish: 
+    english: "Since I\u2019ve been invited to the potluck\u2026I have to let you
+      know that I'm not that great at cooking; do you think noodles will suffice?"
+    spanish: "Como me invitastes a la comida compartida\u2026 debo decirte que no
+      se como cocinar; \xBFcrees que con unos fideos estar\xEDa bien?"
+    nextStepIsReply: 0
+    actionEnglish: 
+    actionSpanish: 
+  _finishInActivity: 0
 --- !u!114 &960020813
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1881,6 +2107,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 960020810}
   m_CullTransparentMesh: 1
+--- !u!114 &960020816
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 960020810}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66456f7876876a4449403b1d864e98af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResidentRoomAccess
+  _resident: {fileID: 11400000, guid: 0c719976073cd624085eccaecb0b264e, type: 2}
+  _isActivity: 0
+  _navigationButton: {fileID: 0}
+  _statusText: {fileID: 0}
 --- !u!1 &1168768528
 GameObject:
   m_ObjectHideFlags: 0
@@ -1892,6 +2134,7 @@ GameObject:
   - component: {fileID: 1168768529}
   - component: {fileID: 1168768531}
   - component: {fileID: 1168768530}
+  - component: {fileID: 1168768532}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2018,6 +2261,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1168768528}
   m_CullTransparentMesh: 1
+--- !u!114 &1168768532
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1168768528}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f32e13cdb74d8aa4f8f159a09ec5fb16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueLocalizedText
+  _englishText: Im doing good
+  _spanishText: 
 --- !u!1001 &1172095973
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2026,6 +2283,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2725419219758914994, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2725419219758914994, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2725419219758914994, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 400
+      objectReference: {fileID: 0}
+    - target: {fileID: 2725419219758914994, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -180.98334
+      objectReference: {fileID: 0}
     - target: {fileID: 4208365219514754230, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -2106,9 +2379,45 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4696397154894936545, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4696397154894936545, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4696397154894936545, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 400
+      objectReference: {fileID: 0}
+    - target: {fileID: 4696397154894936545, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -310.91666
+      objectReference: {fileID: 0}
+    - target: {fileID: 7365232865534036700, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7365232865534036700, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7365232865534036700, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 400
+      objectReference: {fileID: 0}
+    - target: {fileID: 7365232865534036700, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -50.95
+      objectReference: {fileID: 0}
     - target: {fileID: 7392331294905131028, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
       propertyPath: m_Name
       value: Pause Menu
+      objectReference: {fileID: 0}
+    - target: {fileID: 8336233644203978773, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -2303,7 +2612,22 @@ MonoBehaviour:
   - day: 2
     lines:
     - insert placeholder dialogue
+    spanishLines: []
+  _introductoryDialogueSpanish: 
+  _repeatGreeting: How is it going?
+  _repeatGreetingSpanish: 
+  _minigameInvitationSpanish: 
+  _postWinDialogueSpanish: []
   _nextDayScene: APTCenterScene
+  _useStructuredDialogue: 0
+  _openingSteps: []
+  _postWinSteps: []
+  _dailySequences: []
+  _speakerText: {fileID: 0}
+  _actionText: {fileID: 0}
+  _resident: {fileID: 0}
+  _revisitSteps: []
+  _finishInActivity: 0
 --- !u!114 &1285389139
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2464,7 +2788,22 @@ MonoBehaviour:
   - day: 2
     lines:
     - insert placeholder dialogue
+    spanishLines: []
+  _introductoryDialogueSpanish: 
+  _repeatGreeting: How is it going?
+  _repeatGreetingSpanish: 
+  _minigameInvitationSpanish: 
+  _postWinDialogueSpanish: []
   _nextDayScene: APTCenterScene
+  _useStructuredDialogue: 0
+  _openingSteps: []
+  _postWinSteps: []
+  _dailySequences: []
+  _speakerText: {fileID: 0}
+  _actionText: {fileID: 0}
+  _resident: {fileID: 0}
+  _revisitSteps: []
+  _finishInActivity: 0
 --- !u!114 &1301983230
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2594,11 +2933,11 @@ RectTransform:
   - {fileID: 1367021766}
   m_Father: {fileID: 536715947}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0}
-  m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 170, y: -60}
-  m_SizeDelta: {x: 70, y: 70}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: -24, y: 22}
+  m_SizeDelta: {x: 340, y: 99.86014}
+  m_Pivot: {x: 1, y: 0}
 --- !u!114 &1337802773
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2625,7 +2964,23 @@ MonoBehaviour:
   - day: 2
     lines:
     - insert placeholder dialogue
+    spanishLines: []
+  _introductoryDialogueSpanish: "Tengo dificultades para entender la analog\xEDa
+    del \xABtren de la vida\xBB. \xBFCrees que podr\xEDas ayudarme?"
+  _repeatGreeting: How is it going?
+  _repeatGreetingSpanish: 
+  _minigameInvitationSpanish: 
+  _postWinDialogueSpanish: []
   _nextDayScene: APTCenterScene
+  _useStructuredDialogue: 0
+  _openingSteps: []
+  _postWinSteps: []
+  _dailySequences: []
+  _speakerText: {fileID: 0}
+  _actionText: {fileID: 0}
+  _resident: {fileID: 0}
+  _revisitSteps: []
+  _finishInActivity: 0
 --- !u!114 &1337802774
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2702,8 +3057,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 21300000, guid: 7d39e6d27dfe63e4c975809bc800d35d, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -2860,6 +3215,7 @@ GameObject:
   - component: {fileID: 1367021766}
   - component: {fileID: 1367021768}
   - component: {fileID: 1367021767}
+  - component: {fileID: 1367021769}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2884,7 +3240,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_SizeDelta: {x: -48, y: -32}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1367021767
 MonoBehaviour:
@@ -2900,13 +3256,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: next
+  m_text: Next
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2916,7 +3272,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_fontColor: {r: 0.12156863, g: 0.18039216, b: 0.2, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -2933,8 +3289,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 24
-  m_fontSizeBase: 24
+  m_fontSize: 17
+  m_fontSizeBase: 17
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2986,6 +3342,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1367021765}
   m_CullTransparentMesh: 1
+--- !u!114 &1367021769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1367021765}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f32e13cdb74d8aa4f8f159a09ec5fb16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueLocalizedText
+  _englishText: next
+  _spanishText: 
 --- !u!1001 &1617733678
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3118,11 +3488,11 @@ RectTransform:
   - {fileID: 1770325769}
   m_Father: {fileID: 536715947}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -300}
-  m_SizeDelta: {x: 300, y: 100}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: 192, y: -6}
+  m_SizeDelta: {x: 40, y: 40}
+  m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &1621702006
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3149,7 +3519,22 @@ MonoBehaviour:
   - day: 2
     lines:
     - insert placeholder dialogue
+    spanishLines: []
+  _introductoryDialogueSpanish: 
+  _repeatGreeting: How is it going?
+  _repeatGreetingSpanish: 
+  _minigameInvitationSpanish: 
+  _postWinDialogueSpanish: []
   _nextDayScene: APTCenterScene
+  _useStructuredDialogue: 0
+  _openingSteps: []
+  _postWinSteps: []
+  _dailySequences: []
+  _speakerText: {fileID: 0}
+  _actionText: {fileID: 0}
+  _resident: {fileID: 0}
+  _revisitSteps: []
+  _finishInActivity: 0
 --- !u!114 &1621702007
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3219,15 +3604,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.91764706, g: 0.87058824, b: 0.78431374, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 21300000, guid: 1ffcb7504cb817640a35828eabb7afd6, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -3327,6 +3712,7 @@ GameObject:
   - component: {fileID: 1770325769}
   - component: {fileID: 1770325771}
   - component: {fileID: 1770325770}
+  - component: {fileID: 1770325772}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -3360,7 +3746,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1770325768}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
@@ -3453,6 +3839,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1770325768}
   m_CullTransparentMesh: 1
+--- !u!114 &1770325772
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1770325768}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f32e13cdb74d8aa4f8f159a09ec5fb16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueLocalizedText
+  _englishText: Exit
+  _spanishText: 
 --- !u!1 &1794776591
 GameObject:
   m_ObjectHideFlags: 0
@@ -3464,6 +3864,7 @@ GameObject:
   - component: {fileID: 1794776592}
   - component: {fileID: 1794776594}
   - component: {fileID: 1794776593}
+  - component: {fileID: 1794776595}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -3590,6 +3991,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1794776591}
   m_CullTransparentMesh: 1
+--- !u!114 &1794776595
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1794776591}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f32e13cdb74d8aa4f8f159a09ec5fb16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueLocalizedText
+  _englishText: Need help with anything?
+  _spanishText: 
 --- !u!1001 &1824779982
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3903,3 +4318,4 @@ SceneRoots:
   - {fileID: 1172095973}
   - {fileID: 595198323}
   - {fileID: 1364798047}
+  - {fileID: 957816967}

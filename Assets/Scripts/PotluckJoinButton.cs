@@ -13,11 +13,30 @@ public class PotluckJoinButton : MonoBehaviour
     [SerializeField] float shakeDuration = 0.5f;
     [SerializeField] float pauseBetweenShakes = 2f;
 
+    private GameProgressManager _progress;
+    private Coroutine _shake;
+
     void OnEnable()
     {
+        _progress = GameProgressManager.Instance;
+        if (_progress != null) _progress.ProgressChanged += Refresh;
+        Refresh();
+    }
+
+    void OnDisable()
+    {
+        if (_progress != null) _progress.ProgressChanged -= Refresh;
+        if (_shake != null) StopCoroutine(_shake);
+        _shake = null;
+    }
+
+    private void Refresh()
+    {
+        if (joinButton == null) return;
         bool ready = PotluckManager.AllWon(requiredIds);
         joinButton.SetActive(ready);
-        if (ready) StartCoroutine(ShakeLoop());
+        if (ready && _shake == null && isActiveAndEnabled) _shake = StartCoroutine(ShakeLoop());
+        if (!ready && _shake != null) { StopCoroutine(_shake); _shake = null; }
     }
 
     IEnumerator ShakeLoop()

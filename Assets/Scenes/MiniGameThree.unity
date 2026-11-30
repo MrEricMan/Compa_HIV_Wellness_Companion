@@ -806,11 +806,11 @@ RectTransform:
   - {fileID: 2117278254}
   m_Father: {fileID: 2003737007}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 96, y: -162.4}
-  m_SizeDelta: {x: 188, y: 113}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: -24, y: 12}
+  m_SizeDelta: {x: 250, y: 48}
+  m_Pivot: {x: 1, y: 0}
 --- !u!114 &235093626
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1337,6 +1337,127 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1335251129}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &474617980
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 474617981}
+  - component: {fileID: 474617984}
+  - component: {fileID: 474617983}
+  - component: {fileID: 474617982}
+  m_Layer: 0
+  m_Name: Read Source
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &474617981
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 474617980}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 900458368}
+  m_Father: {fileID: 2003737007}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 24, y: 12}
+  m_SizeDelta: {x: 250, y: 48}
+  m_Pivot: {x: 0, y: 0}
+--- !u!114 &474617982
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 474617980}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 474617983}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &474617983
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 474617980}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: cfc64349637fdb148b88a41e7b7296b9, type: 3}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &474617984
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 474617980}
+  m_CullTransparentMesh: 1
 --- !u!1 &538987441
 GameObject:
   m_ObjectHideFlags: 0
@@ -1750,6 +1871,7 @@ GameObject:
   - component: {fileID: 661133473}
   - component: {fileID: 661133475}
   - component: {fileID: 661133474}
+  - component: {fileID: 661133476}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -1876,6 +1998,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 661133472}
   m_CullTransparentMesh: 1
+--- !u!114 &661133476
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 661133472}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f32e13cdb74d8aa4f8f159a09ec5fb16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueLocalizedText
+  _englishText: Can someone have HIV without knowing it?
+  _spanishText: "\xBFPuede alguien tener VIH sin saberlo?"
 --- !u!1 &671409909
 GameObject:
   m_ObjectHideFlags: 0
@@ -1979,6 +2115,22 @@ PrefabInstance:
     - target: {fileID: 2692595767563547171, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
       propertyPath: m_Layer
       value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2725419219758914994, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2725419219758914994, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2725419219758914994, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2725419219758914994, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2888115385001738553, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
       propertyPath: m_Layer
@@ -2104,6 +2256,22 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 5
       objectReference: {fileID: 0}
+    - target: {fileID: 4696397154894936545, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4696397154894936545, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4696397154894936545, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4696397154894936545, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4757318024071368988, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
       propertyPath: m_Layer
       value: 5
@@ -2147,6 +2315,22 @@ PrefabInstance:
     - target: {fileID: 6780777984378931419, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
       propertyPath: m_Layer
       value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7365232865534036700, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7365232865534036700, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7365232865534036700, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7365232865534036700, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7392331294905131028, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
       propertyPath: m_Name
@@ -2229,6 +2413,7 @@ GameObject:
   m_Component:
   - component: {fileID: 753985122}
   - component: {fileID: 753985123}
+  - component: {fileID: 753985124}
   m_Layer: 0
   m_Name: DialogueRunner
   m_TagString: Untagged
@@ -2286,79 +2471,159 @@ MonoBehaviour:
   mapScene: LobbyScene
   stage1Lines:
   - speaker: Jamii
+    speakerSpanish: Jamii
     text: "One of my relatives keeps using HIV and AIDS like they mean the same thing.
       I know there\u2019s a difference, but I\u2019m not sure how to explain it.
       Do you know? Can you ask Compa?"
+    textSpanish: "Uno de mis familiares sigue usando los t\xE9rminos VIH y sida como
+      si significaran lo mismo. S\xE9 que hay una diferencia, pero no tengo claro
+      c\xF3mo explicarla. \xBFT\xFA lo sabes? \xBFPuedes preguntarle a Compa?"
   compaGreeting:
   - speaker: Compa
+    speakerSpanish: Compa
     text: "Hey! What\u2019s on your mind?"
+    textSpanish: "\xA1Hola! \xBFQu\xE9 tienes en mente?"
   options:
   - label: Protect
     isCorrect: 0
     response:
     - speaker: You
+      speakerSpanish: "T\xFA"
       text: How can people protect themselves from HIV?
+      textSpanish: "\xBFC\xF3mo pueden las personas protegerse del VIH?"
     - speaker: Compa
+      speakerSpanish: Compa
       text: People can prevent HIV by using protection during sexual activity, taking
         prevention medicine called PrEP, and avoiding sharing needles or injection
         equipment.
+      textSpanish: "Las personas pueden prevenir el VIH usando protecci\xF3n durante
+        las relaciones sexuales, tomando un medicamento preventivo llamado PrEP y
+        evitando compartir agujas o equipos de inyecci\xF3n."
     - speaker: You
+      speakerSpanish: "T\xFA"
       text: "That\u2019s a useful question, but Jamii wanted to know how HIV and
         AIDS are different. Let me ask Compa another question."
+      textSpanish: "Es una pregunta \xFAtil, pero Jamii quer\xEDa saber cu\xE1l es
+        la diferencia entre el VIH y el sida. Voy a hacerle otra pregunta a Compa."
   - label: Difference
     isCorrect: 1
     response:
     - speaker: You
+      speakerSpanish: "T\xFA"
       text: "What\u2019s the difference between HIV and AIDS?"
+      textSpanish: "\xBFCu\xE1l es la diferencia entre el VIH y el sida?"
     - speaker: Compa
+      speakerSpanish: Compa
       text: "HIV is a virus that attacks the immune system. The body\u2019s defense
         against illness. AIDS is the most advanced stage of HIV infection, when the
         immune system is badly damaged."
+      textSpanish: "El VIH es un virus que ataca el sistema inmunitario, la defensa
+        del cuerpo contra las enfermedades. El sida es la etapa m\xE1s avanzada de
+        la infecci\xF3n por VIH, cuando el sistema inmunitario est\xE1 gravemente
+        da\xF1ado."
     - speaker: You
+      speakerSpanish: "T\xFA"
       text: "So having HIV doesn\u2019t automatically mean someone has AIDS?"
+      textSpanish: "Entonces, \xBFtener VIH no significa autom\xE1ticamente que alguien
+        tenga sida?"
     - speaker: Compa
+      speakerSpanish: Compa
       text: Exactly. HIV treatment can prevent it from progressing to AIDS and help
         people live long, healthy lives.
+      textSpanish: Exactamente. El tratamiento del VIH puede impedir que progrese
+        al sida y ayudar a las personas a vivir una vida larga y saludable.
     - speaker: You
+      speakerSpanish: "T\xFA"
       text: "Got it. I\u2019ll go tell Jamii."
+      textSpanish: "Entendido. Voy a cont\xE1rselo a Jamii."
   - label: Testing
     isCorrect: 0
     response:
     - speaker: You
+      speakerSpanish: "T\xFA"
       text: Why is HIV testing important?
+      textSpanish: "\xBFPor qu\xE9 es importante hacerse la prueba del VIH?"
     - speaker: Compa
+      speakerSpanish: Compa
       text: Testing helps people know their HIV status so they can get treatment
         or explore prevention options.
+      textSpanish: "Hacerse la prueba ayuda a las personas a conocer su estado respecto
+        al VIH para que puedan recibir tratamiento o explorar opciones de prevenci\xF3n."
     - speaker: You
+      speakerSpanish: "T\xFA"
       text: "That\u2019s a useful question, but Jamii wanted to know how HIV and
         AIDS are different. Let me ask Compa another question."
+      textSpanish: "Es una pregunta \xFAtil, pero Jamii quer\xEDa saber cu\xE1l es
+        la diferencia entre el VIH y el sida. Voy a hacerle otra pregunta a Compa."
   - label: Unknowingly
     isCorrect: 0
     response:
     - speaker: You
+      speakerSpanish: "T\xFA"
       text: Can someone have HIV without knowing it?
+      textSpanish: "\xBFPuede alguien tener VIH sin saberlo?"
     - speaker: Compa
+      speakerSpanish: Compa
       text: Yes. Someone can have HIV without any noticeable symptoms. Testing is
         the only way to know for sure.
+      textSpanish: "S\xED. Alguien puede tener VIH sin s\xEDntomas perceptibles.
+        Hacerse la prueba es la \xFAnica manera de saberlo con certeza."
     - speaker: You
+      speakerSpanish: "T\xFA"
       text: "That\u2019s a useful question, but Jamii wanted to know how HIV and
         AIDS are different. Let me ask Compa another question."
+      textSpanish: "Es una pregunta \xFAtil, pero Jamii quer\xEDa saber cu\xE1l es
+        la diferencia entre el VIH y el sida. Voy a hacerle otra pregunta a Compa."
   stage3Lines:
   - speaker: Jamii
+    speakerSpanish: Jamii
     text: "Hey, you\u2019re back! What did you find out?"
+    textSpanish: "\xA1Hola, ya volviste! \xBFQu\xE9 averiguaste?"
   - speaker: You
+    speakerSpanish: "T\xFA"
     text: "HIV is the virus, and AIDS is the most advanced stage of the infection.
       Having HIV doesn\u2019t mean someone has AIDS. Treatment can prevent that progression."
+    textSpanish: "El VIH es el virus, y el sida es la etapa m\xE1s avanzada de la
+      infecci\xF3n. Tener VIH no significa tener sida. El tratamiento puede prevenir
+      esa progresi\xF3n."
   - speaker: Jamii
+    speakerSpanish: Jamii
     text: "That makes more sense. Thanks for looking into it! Next time it comes
       up, I\u2019ll have a clearer way to explain it."
+    textSpanish: "Eso tiene m\xE1s sentido. \xA1Gracias por revisarlo! La pr\xF3xima
+      vez que surja el tema, sabr\xE9 explicarlo con m\xE1s claridad."
   - speaker: You
+    speakerSpanish: "T\xFA"
     text: Of course! By the way, are you coming to the community potluck?
+    textSpanish: "\xA1Claro! Por cierto, \xBFvas a venir a la comida compartida de
+      la comunidad?"
   - speaker: Jamii
+    speakerSpanish: Jamii
     text: "Wouldn\u2019t miss it. I\u2019m bringing bariis iskukaris, so come hungry.
       I keep telling myself I\u2019ll make a small batch, but that never works out."
+    textSpanish: "No me la perder\xEDa. Voy a llevar bariis iskukaris, as\xED que
+      ven con hambre. Siempre me digo que preparar\xE9 una cantidad peque\xF1a, pero
+      nunca me sale as\xED."
   - speaker: You
+    speakerSpanish: "T\xFA"
     text: "Great, I\u2019m excited to try it!"
+    textSpanish: "\xA1Genial, tengo muchas ganas de probarlo!"
+--- !u!114 &753985124
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 753985121}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66456f7876876a4449403b1d864e98af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResidentRoomAccess
+  _resident: {fileID: 11400000, guid: 9728f094cfc70dd4aacc249e75149e2e, type: 2}
+  _isActivity: 1
+  _navigationButton: {fileID: 0}
+  _statusText: {fileID: 0}
 --- !u!1 &820057489
 GameObject:
   m_ObjectHideFlags: 0
@@ -2507,6 +2772,7 @@ GameObject:
   - component: {fileID: 826295031}
   - component: {fileID: 826295033}
   - component: {fileID: 826295032}
+  - component: {fileID: 826295034}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -2633,6 +2899,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 826295030}
   m_CullTransparentMesh: 1
+--- !u!114 &826295034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 826295030}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f32e13cdb74d8aa4f8f159a09ec5fb16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueLocalizedText
+  _englishText: Return to Jamii
+  _spanishText: Volver con Jamii
 --- !u!224 &827363418 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 4208365219514754230, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
@@ -2852,6 +3132,143 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 889144761}
+  m_CullTransparentMesh: 1
+--- !u!1 &900458367
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 900458368}
+  - component: {fileID: 900458370}
+  - component: {fileID: 900458369}
+  m_Layer: 0
+  m_Name: Label
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &900458368
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900458367}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 474617981}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: -24, y: -12}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &900458369
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900458367}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: Read source
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 0.12156863, g: 0.18039216, b: 0.2, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: 0
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 18
+  m_fontSizeBase: 18
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &900458370
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900458367}
   m_CullTransparentMesh: 1
 --- !u!1 &1101529990
 GameObject:
@@ -3134,6 +3551,7 @@ GameObject:
   - component: {fileID: 1272766722}
   - component: {fileID: 1272766724}
   - component: {fileID: 1272766723}
+  - component: {fileID: 1272766725}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -3260,6 +3678,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1272766721}
   m_CullTransparentMesh: 1
+--- !u!114 &1272766725
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1272766721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f32e13cdb74d8aa4f8f159a09ec5fb16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueLocalizedText
+  _englishText: Why is HIV testing important?
+  _spanishText: "\xBFPor qu\xE9 es importante hacerse la prueba del VIH?"
 --- !u!1 &1335251128
 GameObject:
   m_ObjectHideFlags: 0
@@ -3787,6 +4219,7 @@ GameObject:
   - component: {fileID: 1729628413}
   - component: {fileID: 1729628415}
   - component: {fileID: 1729628414}
+  - component: {fileID: 1729628416}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -3915,6 +4348,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1729628412}
   m_CullTransparentMesh: 1
+--- !u!114 &1729628416
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1729628412}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f32e13cdb74d8aa4f8f159a09ec5fb16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueLocalizedText
+  _englishText: 'How can people protect themselves from HIV?
+
+'
+  _spanishText: "\xBFC\xF3mo pueden las personas protegerse del VIH?"
 --- !u!1 &1779726614
 GameObject:
   m_ObjectHideFlags: 0
@@ -4329,6 +4778,7 @@ GameObject:
   - component: {fileID: 1933308914}
   - component: {fileID: 1933308916}
   - component: {fileID: 1933308915}
+  - component: {fileID: 1933308917}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -4457,6 +4907,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1933308913}
   m_CullTransparentMesh: 1
+--- !u!114 &1933308917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1933308913}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f32e13cdb74d8aa4f8f159a09ec5fb16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueLocalizedText
+  _englishText: 'Ask Compa
+
+'
+  _spanishText: Preguntar a Compa
 --- !u!1 &1938673629
 GameObject:
   m_ObjectHideFlags: 0
@@ -4679,6 +5145,7 @@ GameObject:
   - component: {fileID: 1958667380}
   - component: {fileID: 1958667382}
   - component: {fileID: 1958667381}
+  - component: {fileID: 1958667383}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -4805,6 +5272,20 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1958667379}
   m_CullTransparentMesh: 1
+--- !u!114 &1958667383
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1958667379}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f32e13cdb74d8aa4f8f159a09ec5fb16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueLocalizedText
+  _englishText: "What\u2019s the difference between HIV and AIDS? "
+  _spanishText: "\xBFCu\xE1l es la diferencia entre el VIH y el sida?"
 --- !u!1 &2003737006
 GameObject:
   m_ObjectHideFlags: 0
@@ -4816,6 +5297,7 @@ GameObject:
   - component: {fileID: 2003737007}
   - component: {fileID: 2003737009}
   - component: {fileID: 2003737008}
+  - component: {fileID: 2003737010}
   m_Layer: 5
   m_Name: Explanation
   m_TagString: Untagged
@@ -4837,12 +5319,14 @@ RectTransform:
   m_Children:
   - {fileID: 2124501670}
   - {fileID: 235093625}
+  - {fileID: 2137270496}
+  - {fileID: 474617981}
   m_Father: {fileID: 1335251129}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0.5}
-  m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 313.6, y: 103.6}
-  m_SizeDelta: {x: 578.5, y: 438}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 620, y: 340}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2003737008
 MonoBehaviour:
@@ -4864,7 +5348,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 7e153962827a5e94697ab67bbd6814db, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 0861f7949c1ba2543b5ca66872bde36e, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -4882,6 +5366,25 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2003737006}
   m_CullTransparentMesh: 1
+--- !u!114 &2003737010
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2003737006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7da5600192a20c1428749054c3d690a8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MinigameExplanationPanel
+  _resident: {fileID: 11400000, guid: 9728f094cfc70dd4aacc249e75149e2e, type: 2}
+  _data: {fileID: 11400000, guid: 1e6129ed0b1960f4fb175def2cbb5efd, type: 2}
+  _title: {fileID: 2137270497}
+  _body: {fileID: 2124501671}
+  _continueButton: {fileID: 235093626}
+  _sourceButton: {fileID: 474617982}
+  _manageContinue: 0
 --- !u!1 &2007180265
 GameObject:
   m_ObjectHideFlags: 0
@@ -5126,11 +5629,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 2003737007}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 543, y: 40}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 28, y: -50}
+  m_SizeDelta: {x: 564, y: 220}
+  m_Pivot: {x: 0, y: 1}
 --- !u!114 &2124501671
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5157,15 +5660,15 @@ MonoBehaviour:
     has AIDS. Effective treatment can prevent that progression, and learning the
     difference helps us correct misinformation.
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: d90461de5000fff4bba86ae7332e2a4d, type: 2}
-  m_sharedMaterial: {fileID: 9003161767097698605, guid: d90461de5000fff4bba86ae7332e2a4d, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
     rgba: 4281544223
-  m_fontColor: {r: 0.121568635, g: 0.18039216, b: 0.20000002, a: 1}
+  m_fontColor: {r: 0.91764706, g: 0.87058824, b: 0.78431374, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -5182,15 +5685,15 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 33
-  m_fontSizeBase: 33
+  m_fontSize: 16
+  m_fontSizeBase: 16
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
-  m_VerticalAlignment: 512
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
   m_characterHorizontalScale: 1
@@ -5246,6 +5749,7 @@ GameObject:
   - component: {fileID: 2126835910}
   - component: {fileID: 2126835912}
   - component: {fileID: 2126835911}
+  - component: {fileID: 2126835913}
   m_Layer: 5
   m_Name: Text (TMP)
   m_TagString: Untagged
@@ -5371,6 +5875,157 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2126835909}
+  m_CullTransparentMesh: 1
+--- !u!114 &2126835913
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2126835909}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f32e13cdb74d8aa4f8f159a09ec5fb16, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueLocalizedText
+  _englishText: Button
+  _spanishText: 
+--- !u!1 &2137270495
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2137270496}
+  - component: {fileID: 2137270498}
+  - component: {fileID: 2137270497}
+  m_Layer: 0
+  m_Name: Activity Title
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2137270496
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2137270495}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2003737007}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 28, y: -14}
+  m_SizeDelta: {x: 564, y: 30}
+  m_Pivot: {x: 0, y: 1}
+--- !u!114 &2137270497
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2137270495}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 0.91764706, g: 0.87058824, b: 0.78431374, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: 0
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 22
+  m_fontSizeBase: 22
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &2137270498
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2137270495}
   m_CullTransparentMesh: 1
 --- !u!1 &2144223043
 GameObject:

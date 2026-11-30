@@ -58,7 +58,7 @@ public class LobbyDayController : MonoBehaviour
     {
         CloseDialogue();
         _compaNpc.SetActive(day == 1);
-        _kaiNpc.SetActive(day >= 2);
+        _kaiNpc.SetActive(day == 2);
     }
 
     public void OpenCompaDialogue()
