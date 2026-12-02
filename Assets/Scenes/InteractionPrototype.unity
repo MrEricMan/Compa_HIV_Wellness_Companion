@@ -1400,7 +1400,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2d9addbd09efabc47b5cab35013ab2d1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpeechToText
-  avatarBrain: {fileID: 1961567220}
 --- !u!1 &586228582
 GameObject:
   m_ObjectHideFlags: 0
@@ -3354,6 +3353,15 @@ GameObject:
   - component: {fileID: 1961567219}
   - component: {fileID: 1961567218}
   - component: {fileID: 1961567224}
+  - component: {fileID: 1961567232}
+  - component: {fileID: 1961567231}
+  - component: {fileID: 1961567230}
+  - component: {fileID: 1961567229}
+  - component: {fileID: 1961567228}
+  - component: {fileID: 1961567227}
+  - component: {fileID: 1961567226}
+  - component: {fileID: 1961567225}
+  - component: {fileID: 1961567233}
   m_Layer: 0
   m_Name: NPC
   m_TagString: Untagged
@@ -3390,15 +3398,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4e92a79a21d5234da40924a45159eef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AvatarVoice
-  provider: 0
-  openAIVoice: 8
-  openAIModel: gpt-4o-mini-tts
-  voiceDirection: Speak naturally, but upbeat and friendly.
-  elevenLabsVoiceId: 
-  elevenLabsModel: eleven_multilingual_v2
-  customVoiceSettings: 0
-  stability: 0.5
-  similarity: 0.75
 --- !u!114 &1961567219
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3411,8 +3410,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f2dd325cd703c44c970561378aab9f9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AvatarMemory
-  updateEveryExchanges: 3
-  fileLabel: 
 --- !u!114 &1961567220
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3425,19 +3422,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cb25010f2cfb2fe43b46328ffd9a5ca8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AvatarBrain
-  persona: {fileID: 11400000, guid: 10cfd2f1c552cbd448ad3e1c5666be7d, type: 2}
-  voice: {fileID: 1961567223}
-  lipSync: {fileID: 1961567222}
-  body: {fileID: 1961567221}
-  memory: {fileID: 1961567219}
-  avatarVoice: {fileID: 1961567218}
-  microphoneIndex: 0
-  recordSeconds: 15
-  sampleRate: 16000
-  greetOnStart: 0
-  showUI: 0
-  showKnowledgePanel: 0
-  showReplyBox: 0
 --- !u!114 &1961567221
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3450,26 +3434,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: abc5e1ef3b8bb6443b74c8c9b0f05c09, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AvatarBody
-  animator: {fileID: 0}
-  faceRenderer: {fileID: 0}
-  lookTarget: {fileID: 330585546}
-  lipSync: {fileID: 1961567222}
-  headLookWeight: 0.55
-  maxHeadYaw: 32
-  maxHeadPitch: 18
-  lookSpeed: 3.2
-  breathAmplitude: 1.1
-  breathSpeed: 0.22
-  swayAmplitude: 0.9
-  swaySpeed: 0.13
-  blinkShape: 
-  blinkMinGap: 2.6
-  blinkMaxGap: 6.5
-  blinkDuration: 0.13
-  gestureAmplitude: 4.5
-  listenLean: 3.5
-  talkNod: 1.5
-  talkNodNoMouth: 5
 --- !u!114 &1961567222
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3482,16 +3446,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: acbde1698e9ab294d8ccdcd4e383d0a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AvatarLipSync
-  faceRenderer: {fileID: 0}
-  source: {fileID: 1961567223}
-  jawShape: 
-  roundShape: 
-  wideShape: 
-  gain: 2600
-  noiseFloor: 0.0018
-  maxJaw: 85
-  smoothing: 0.3
-  peakOpen: 0
 --- !u!82 &1961567223
 AudioSource:
   m_ObjectHideFlags: 0
@@ -3601,37 +3555,324 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4c9f432742e03842a38f96ddec8e6a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AvatarSpeechBubble
-  brain: {fileID: 1961567220}
+--- !u!114 &1961567225
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1961567213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b47cbce6a478034db16ea7e99a70e06, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AvatarActions
+  actions:
+  - name: 
+    on: 0
+    whenToUse: 
+    sendsText: 0
+    textName: 
+    textMeans: 
+    onlyTheseValues: []
+    whenAsked:
+      m_PersistentCalls:
+        m_Calls: []
+    whenAskedWithText:
+      m_PersistentCalls:
+        m_Calls: []
+    thenTellHer: 
+  facts: []
+  factsTitle: 'What the game knows right now. Use these when the person asks about
+    their progress:'
+  keepAvatarWhenSceneChanges: 0
+  logRequests: 1
+--- !u!114 &1961567226
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1961567213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e013d346598302145a528c679f109c45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AvatarLive
+  provider: 1
+  openAIModel: gpt-realtime-2.1
+  openAIVoice: marin
+  transcribeModel: gpt-4o-mini-transcribe
+  turnStyle: 0
+  pauseMilliseconds: 500
+  eagerness: 3
+  lookInNotes: 1
+  whenToLook: Look up facts using your tool look_in_notes. Call this when the person
+    asks a factual question that ONLY your notes may cover. Do not call it for greetings
+    or small talk. Call  look_in_notes and then answer from what it returns.
+  notesPerLookup: 3
+  elevenLabsAgentId: agent_6401m8nbd87ef6bsdrjz2tere6r3
+  sendPersonaToAgent: 1
+  agentBrainLabel: the agent's brain
+  cutInByVoice: 1
+  cutInLoudness: 1.6
+  cutInAfter: 0.15
+  quietestVoice: 0.036
+  wearingHeadphones: 0
+  micShutAfterShe: 0.15
+  logCutInMeter: 0
+  voice: {fileID: 0}
+  micDevice: 
+  notesReady: 0
+  actionsJson: 
+--- !u!114 &1961567227
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1961567213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 366dc4800db40e24e9e40c9f9a044d6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AvatarConnection
+  keyHome: 1
+  workerUrl: https://avatar-proxy.tessajohnson005.workers.dev/
+  appPassword: GFG_AETAPT_COMPA
+  openAIBase: https://api.openai.com
+  workerOpenAIPrefix: /openai
+  chatPath: /v1/chat/completions
+  speechToTextPath: /v1/audio/transcriptions
+  textToSpeechPath: /v1/audio/speech
+  embeddingsPath: /v1/embeddings
+  liveTokenPath: /v1/realtime/client_secrets
+  liveSocketUrl: wss://api.openai.com/v1/realtime
+  elevenLabsBase: https://api.elevenlabs.io
+  workerElevenLabsPrefix: /eleven
+  elevenTextToSpeechPath: /v1/text-to-speech/
+  elevenSignedUrlPath: /v1/convai/conversation/get-signed-url
+  chatTimeout: 60
+  speechTimeout: 90
+--- !u!114 &1961567228
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1961567213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 606801929b6af2a4aaec8ef2c31e3035, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AvatarVoice
+  provider: 1
+  openAIVoice: 8
+  openAIModel: gpt-4o-mini-tts
+  voiceDirection: Speak at a natural, relaxed pace.
+  elevenLabsVoiceId: NCXuWNJQQvNzPsNoESwl
+  elevenLabsModel: eleven_multilingual_v2
+  customVoiceSettings: 0
+  stability: 0.5
+  similarity: 0.75
+--- !u!114 &1961567229
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1961567213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d5d11e44cf634b4588f472beec85ac7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AvatarMemory
+  updateEveryExchanges: 3
+  fileLabel: 
+--- !u!114 &1961567230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1961567213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fc5c1e353649604e8908f55eddc6ab1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AvatarBrain
+  persona: {fileID: 11400000, guid: 3234fdfd43aa5db49b2b9a9621d509b8, type: 2}
   voice: {fileID: 1961567223}
+  lipSync: {fileID: 1961567232}
+  body: {fileID: 1961567231}
+  memory: {fileID: 1961567229}
+  avatarVoice: {fileID: 1961567228}
+  live: {fileID: 1961567226}
+  bubble: {fileID: 0}
+  actions: {fileID: 1961567225}
+  startMode: 0
+  allowModeSwitch: 1
+  talkEngine: 1
+  textModeSpeaksAloud: 0
+  textModeUsesKnowledge: 1
+  microphoneIndex: 0
+  recordSeconds: 15
+  sampleRate: 16000
+  greetOnStart: 1
+  showUI: 1
+  showKnowledgePanel: 1
+  showReplyBox: 1
+  look:
+    growOnPhones: 1
+    size: 1
+    font: {fileID: 0}
+    fontSize: 16
+    textColor: {r: 1, g: 1, b: 1, a: 1}
+    faintTextColor: {r: 0.75, g: 0.78, b: 0.8, a: 1}
+    chooserTitle: How do you want to chat?
+    talkTitle: TALK
+    talkNote: 'Speak and listen.
+
+      For a quiet place.'
+    textTitle: TEXT
+    textNote: 'Type and read. No sound.
+
+      For a busy place.'
+    screenDim: {r: 0, g: 0, b: 0, a: 0.6}
+    cardColor: {r: 0.16, g: 0.18, b: 0.24, a: 0.96}
+    cardTextColor: {r: 1, g: 1, b: 1, a: 1}
+    cardSize: {x: 230, y: 140}
+    talkButtonSize: {x: 300, y: 60}
+    talkButtonColor: {r: 0.16, g: 0.18, b: 0.24, a: 0.92}
+    talkButtonActiveColor: {r: 0.2, g: 0.55, b: 0.42, a: 0.95}
+    talkButtonTextColor: {r: 1, g: 1, b: 1, a: 1}
+    idleLabel: HOLD to talk  (or hold SPACE)
+    listeningLabel: listening -- release to send
+    thinkingLabel: thinking...
+    speakingLabel: speaking (hold to interrupt)
+    liveIdleLabel: just talk  (tap to hush her)
+    liveSpeakingLabel: speaking -- talk over her, or tap
+    typeHint: type here...
+    sendLabel: Send
+    textBoxColor: {r: 0.1, g: 0.11, b: 0.14, a: 0.95}
+    typedTextColor: {r: 1, g: 1, b: 1, a: 1}
+    sendButtonColor: {r: 0.2, g: 0.45, b: 0.75, a: 0.95}
+    textBoxWidth: 420
+    replyBoxColor: {r: 0.1, g: 0.11, b: 0.14, a: 0.9}
+    replyTextColor: {r: 1, g: 1, b: 1, a: 1}
+    yourWordsColor: {r: 0.85, g: 0.9, b: 1, a: 0.9}
+    talkModeLabel: TALK mode  -  tap for Text
+    textModeLabel: TEXT mode  -  tap for Talk
+    modeButtonColor: {r: 0.16, g: 0.18, b: 0.24, a: 0.9}
+    showWhichKey: 1
+    whichKeyColor: {r: 0.9, g: 0.9, b: 0.95, a: 0.85}
+    liveLineColor: {r: 0.72, g: 0.96, b: 0.86, a: 0.9}
+    showStatus: 1
+    showMemoryCount: 1
+--- !u!114 &1961567231
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1961567213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ee47764027bc1147adc3aec1915c3ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AvatarBody
   animator: {fileID: 0}
-  anchor: {fileID: 320820397}
-  worldOffset: {x: 0.28, y: 0.22, z: 0}
-  width: 340
-  font: {fileID: 12800000, guid: f4eec857a4fdf2f43be0e9f3d1a984e7, type: 3}
-  fontSize: 20
-  fontStyle: 0
-  textColor: {r: 0.12, g: 0.12, b: 0.14, a: 1}
-  textAlignment: 0
-  showName: 1
-  nameFontStyle: 1
-  nameColor: {r: 0.35, g: 0.35, b: 0.4, a: 1}
-  nameSizeScale: 0.7
-  shape: 1
-  cornerRadius: 14
-  padding: {x: 16, y: 12}
-  tail: 1
-  tailSize: {x: 26, y: 22}
-  tailInset: 22
-  bubbleColor: {r: 1, g: 1, b: 1, a: 1}
-  outline: 1
-  outlineColor: {r: 0.1, g: 0.1, b: 0.12, a: 1}
-  outlineWidth: 3
-  doubleGap: 2
-  dropShadow: 1
-  shadowColor: {r: 0, g: 0, b: 0, a: 0.3}
-  shadowOffset: {x: 4, y: 4}
-  hideBottomReplyBox: 1
-  lingerSeconds: 2.5
+  faceRenderer: {fileID: 0}
+  lookTarget: {fileID: 330585546}
+  lipSync: {fileID: 1961567232}
+  headLookWeight: 0.55
+  maxHeadYaw: 32
+  maxHeadPitch: 18
+  lookSpeed: 3.2
+  breathAmplitude: 1.1
+  breathSpeed: 0.22
+  swayAmplitude: 0.9
+  swaySpeed: 0.13
+  blinkShape: 
+  blinkMinGap: 2.6
+  blinkMaxGap: 6.5
+  blinkDuration: 0.13
+  gestureAmplitude: 4.5
+  listenLean: 3.5
+  talkNod: 1.5
+  talkNodNoMouth: 5
+--- !u!114 &1961567232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1961567213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0adb86acafbc1ae48997b815ec77c86a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AvatarLipSync
+  faceRenderer: {fileID: 0}
+  source: {fileID: 1961567223}
+  jawShape: 
+  roundShape: 
+  wideShape: 
+  gain: 2600
+  noiseFloor: 0.0018
+  maxJaw: 85
+  smoothing: 0.3
+  peakOpen: 0
+  externalLevel: -1
+--- !u!23 &1961567233
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1961567213}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 0}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
 --- !u!1001 &6039376344703039565
 PrefabInstance:
   m_ObjectHideFlags: 0
