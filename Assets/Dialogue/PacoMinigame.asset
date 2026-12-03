@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1ffbacc89871cf408c9c8bd143af4c6, type: 3}
+  m_Name: PacoMinigame
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueMinigameData
+  _beats:
+  - isPlayer: 0
+    atCompa: 0
+    english: "Look, it\u2019s been bothering me that Compa and I aren\u2019t on talking
+      terms. I can\u2019t really go to the potluck if he and I have beef. Can you
+      figure out why he\u2019s mad at me?"
+    spanish: "Mira, me tiene preocupado que Compa y yo no nos estemos hablando. No
+      puedo ir a la comida compartida si tenemos un conflicto. \xBFPodr\xEDas averiguar
+      por qu\xE9 est\xE1 enojado conmigo?"
+    actionEnglish: Speak to Compa
+    actionSpanish: Hablar con Compa
+    choices: []
+  - isPlayer: 1
+    atCompa: 1
+    english: "Hey, Paco says you two aren\u2019t talking. What happened?"
+    spanish: "Oye, Paco dice que ustedes dos no se est\xE1n hablando. \xBFQu\xE9
+      pas\xF3?"
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 0
+    atCompa: 1
+    english: "We used to be roommates. He\u2019d help himself to my food, and I\u2019d
+      let it slide. Then he ate the leftover arepas I\u2019d saved. My name was on
+      the container!"
+    spanish: "Antes viv\xEDamos juntos. \xC9l se serv\xEDa de mi comida y yo lo dejaba
+      pasar. Luego se comi\xF3 las arepas que me hab\xEDan sobrado y que hab\xEDa
+      guardado. \xA1El recipiente ten\xEDa mi nombre!"
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 1
+    atCompa: 1
+    english: Did you ever tell him it bothered you?
+    spanish: "\xBFAlguna vez le dijiste que eso te molestaba?"
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 0
+    atCompa: 1
+    english: "No\u2026 I figured he knew. After we moved out, we just stopped talking."
+    spanish: "No\u2026 Supuse que lo sab\xEDa. Cuando dejamos de vivir juntos, simplemente
+      dejamos de hablar."
+    actionEnglish: Return to Paco
+    actionSpanish: Volver con Paco
+    choices: []
+  - isPlayer: 1
+    atCompa: 0
+    english: Compa said you used to eat his food without asking. Those leftover arepas
+      were the last straw.
+    spanish: "Compa dijo que sol\xEDas comerte su comida sin preguntar. Esas arepas
+      que le hab\xEDan sobrado fueron la gota que colm\xF3 el vaso."
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 0
+    atCompa: 0
+    english: "I thought we shared everything back then. I didn\u2019t realize it
+      bothered him that much."
+    spanish: "Pensaba que en aquel entonces compart\xEDamos todo. No me di cuenta
+      de que le molestaba tanto."
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 1
+    atCompa: 0
+    english: "He wishes you\u2019d asked. And he realizes he should\u2019ve said
+      something."
+    spanish: "Le habr\xEDa gustado que le preguntaras. Y reconoce que \xE9l deber\xEDa
+      haberte dicho algo."
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 0
+    atCompa: 0
+    english: "Yeah\u2026 I guess I still do a lot of guessing. The girl I\u2019m
+      seeing told me she has HIV, and I\u2019ve been trying to figure out what that
+      means for us."
+    spanish: "S\xED\u2026 Supongo que todav\xEDa hago muchas suposiciones. La chica
+      con la que estoy saliendo me dijo que tiene VIH, y he estado intentando entender
+      qu\xE9 significa eso para nosotros."
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 1
+    atCompa: 0
+    english: Have you talked to her about your questions?
+    spanish: "\xBFHas hablado con ella sobre tus dudas?"
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 0
+    atCompa: 0
+    english: "Not yet. I don\u2019t want to make her uncomfortable."
+    spanish: "Todav\xEDa no. No quiero hacerla sentir inc\xF3moda."
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 1
+    atCompa: 0
+    english: "You could ask if she\u2019s comfortable talking about it. Let her tell
+      you how she feels."
+    spanish: "Podr\xEDas preguntarle si se siente c\xF3moda hablando del tema. Deja
+      que te cuente c\xF3mo se siente."
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 0
+    atCompa: 0
+    english: "Yeah, I\u2019d rather hear how she feels than keep guessing. I\u2019ll
+      ask her when we talk next."
+    spanish: "S\xED, prefiero escuchar c\xF3mo se siente en vez de seguir haciendo
+      suposiciones. Se lo preguntar\xE9 la pr\xF3xima vez que hablemos."
+    actionEnglish: 
+    actionSpanish: 
+    choices: []
+  - isPlayer: 1
+    atCompa: 0
+    english: And it sounds like you and Compa have a conversation overdue.
+    spanish: "Y parece que t\xFA y Compa tienen una conversaci\xF3n pendiente."
+    actionEnglish: 
+    actionSpanish: 
+    choices: []

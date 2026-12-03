@@ -87,6 +87,8 @@ public class MinigameTwo : MonoBehaviour
         StartHandPrompt();
     }
 
+    public event System.Action Completed;
+
     private void EndGame(bool won)
     {
         if (!gameRunning) {return;}
@@ -97,6 +99,9 @@ public class MinigameTwo : MonoBehaviour
         if (audioSource != null) {audioSource.Stop();}
         if (winScreen != null) {winScreen.SetActive(won);}
         if (gameOverScreen != null) {gameOverScreen.SetActive(!won);}
+
+        // Main's RecordPlayerCompletionBridge records a win, so only fire on a win.
+        if (won) {Completed?.Invoke();}
     }
 
     #endregion

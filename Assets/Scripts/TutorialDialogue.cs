@@ -9,7 +9,9 @@ public class TutorialDialogue : MonoBehaviour
     public class Line
     {
         public string speaker = "Valentine";
+        public string speakerSpanish;
         [TextArea(2, 4)] public string text;
+        [TextArea(2, 4)] public string textSpanish;
     }
 
     [SerializeField] Line[] lines;
@@ -40,9 +42,9 @@ public class TutorialDialogue : MonoBehaviour
     void ShowNext()
     {
         index++;
-        speakerText.text = lines[index].speaker.ToUpper();
+        speakerText.text = DialogueLanguage.Select(lines[index].speaker, lines[index].speakerSpanish).ToUpper();
         if (routine != null) StopCoroutine(routine);
-        routine = StartCoroutine(Type(lines[index].text));
+        routine = StartCoroutine(Type(DialogueLanguage.Select(lines[index].text, lines[index].textSpanish)));
     }
 
     IEnumerator Type(string full)
