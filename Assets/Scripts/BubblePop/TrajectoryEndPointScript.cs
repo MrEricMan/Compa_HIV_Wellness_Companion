@@ -26,7 +26,7 @@ public class TrajectoryEndPointScript : MonoBehaviour
 
     private void Update()
 {
-    Vector3 mousePosition = Input.mousePosition;
+    Vector3 mousePosition = PointerInput.Position;
     mousePosition.z = cameraDepth;
 
     transform.position = mainCamera.ScreenToWorldPoint(mousePosition);

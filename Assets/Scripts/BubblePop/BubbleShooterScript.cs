@@ -21,7 +21,7 @@ public class BubbleShooterScript : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetMouseButtonDown(0))
+        if (PointerInput.PressedThisFrame)
         {
             Fire();
         }
@@ -36,7 +36,7 @@ public class BubbleShooterScript : MonoBehaviour
             aimCamera.transform.forward
         );
 
-        Vector3 mousePosition = Input.mousePosition;
+        Vector3 mousePosition = PointerInput.Position;
         mousePosition.z = cameraDepth;
 
         return aimCamera.ScreenToWorldPoint(mousePosition);
