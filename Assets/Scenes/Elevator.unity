@@ -476,6 +476,7 @@ GameObject:
   - component: {fileID: 115922732}
   - component: {fileID: 115922731}
   - component: {fileID: 115922730}
+  - component: {fileID: 115922733}
   m_Layer: 5
   m_Name: JamiiButton
   m_TagString: Untagged
@@ -547,16 +548,16 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 925267358}
-        m_TargetAssemblyTypeName: ElevatorUIScript, Assembly-CSharp
-        m_MethodName: ChangeScene
-        m_Mode: 5
+      - m_Target: {fileID: 115922733}
+        m_TargetAssemblyTypeName: ResidentRoomAccess, Assembly-CSharp
+        m_MethodName: Visit
+        m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgumentAssemblyTypeName: 
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: MiniGameThree
+          m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &115922731
@@ -597,6 +598,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 115922728}
   m_CullTransparentMesh: 1
+--- !u!114 &115922733
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 115922728}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66456f7876876a4449403b1d864e98af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResidentRoomAccess
+  _resident: {fileID: 11400000, guid: 9728f094cfc70dd4aacc249e75149e2e, type: 2}
+  _isActivity: 0
+  _navigationButton: {fileID: 115922730}
+  _statusText: {fileID: 950945607}
 --- !u!1 &161197228
 GameObject:
   m_ObjectHideFlags: 0
@@ -892,6 +909,7 @@ GameObject:
   - component: {fileID: 329070210}
   - component: {fileID: 329070209}
   - component: {fileID: 329070208}
+  - component: {fileID: 329070211}
   m_Layer: 5
   m_Name: KaiButton
   m_TagString: Untagged
@@ -963,16 +981,16 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 925267358}
-        m_TargetAssemblyTypeName: ElevatorUIScript, Assembly-CSharp
-        m_MethodName: ChangeScene
-        m_Mode: 5
+      - m_Target: {fileID: 329070211}
+        m_TargetAssemblyTypeName: ResidentRoomAccess, Assembly-CSharp
+        m_MethodName: Visit
+        m_Mode: 0
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgumentAssemblyTypeName: 
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: NPCInteractionScene
+          m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &329070209
@@ -1013,6 +1031,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 329070206}
   m_CullTransparentMesh: 1
+--- !u!114 &329070211
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 329070206}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66456f7876876a4449403b1d864e98af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResidentRoomAccess
+  _resident: {fileID: 11400000, guid: 0c719976073cd624085eccaecb0b264e, type: 2}
+  _isActivity: 0
+  _navigationButton: {fileID: 329070208}
+  _statusText: {fileID: 1031971754}
 --- !u!1 &415786151
 GameObject:
   m_ObjectHideFlags: 0
@@ -1025,6 +1059,7 @@ GameObject:
   - component: {fileID: 415786155}
   - component: {fileID: 415786154}
   - component: {fileID: 415786153}
+  - component: {fileID: 415786156}
   m_Layer: 5
   m_Name: PacoButton
   m_TagString: Untagged
@@ -1095,7 +1130,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 415786154}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 415786156}
+        m_TargetAssemblyTypeName: ResidentRoomAccess, Assembly-CSharp
+        m_MethodName: Visit
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &415786154
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1134,6 +1181,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 415786151}
   m_CullTransparentMesh: 1
+--- !u!114 &415786156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 415786151}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66456f7876876a4449403b1d864e98af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResidentRoomAccess
+  _resident: {fileID: 11400000, guid: b6f5aa85aac57604ea4f5b34afa2fb92, type: 2}
+  _isActivity: 0
+  _navigationButton: {fileID: 415786153}
+  _statusText: {fileID: 101617622}
 --- !u!1 &565179368
 GameObject:
   m_ObjectHideFlags: 0
@@ -2241,6 +2304,7 @@ GameObject:
   - component: {fileID: 1219206804}
   - component: {fileID: 1219206803}
   - component: {fileID: 1219206802}
+  - component: {fileID: 1219206805}
   m_Layer: 5
   m_Name: ElenaButton
   m_TagString: Untagged
@@ -2311,7 +2375,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1219206803}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1219206805}
+        m_TargetAssemblyTypeName: ResidentRoomAccess, Assembly-CSharp
+        m_MethodName: Visit
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1219206803
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2350,6 +2426,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1219206800}
   m_CullTransparentMesh: 1
+--- !u!114 &1219206805
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1219206800}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66456f7876876a4449403b1d864e98af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResidentRoomAccess
+  _resident: {fileID: 11400000, guid: a0a8d29f75e1c0d4da0f266741396266, type: 2}
+  _isActivity: 0
+  _navigationButton: {fileID: 1219206802}
+  _statusText: {fileID: 1295242852}
 --- !u!1 &1295242849
 GameObject:
   m_ObjectHideFlags: 0
@@ -2658,6 +2750,7 @@ GameObject:
   - component: {fileID: 1485197159}
   - component: {fileID: 1485197158}
   - component: {fileID: 1485197157}
+  - component: {fileID: 1485197160}
   m_Layer: 5
   m_Name: AdelinaButton
   m_TagString: Untagged
@@ -2728,7 +2821,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1485197158}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1485197160}
+        m_TargetAssemblyTypeName: ResidentRoomAccess, Assembly-CSharp
+        m_MethodName: Visit
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1485197158
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2767,6 +2872,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1485197155}
   m_CullTransparentMesh: 1
+--- !u!114 &1485197160
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1485197155}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66456f7876876a4449403b1d864e98af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ResidentRoomAccess
+  _resident: {fileID: 11400000, guid: 3536bb4b96eabdb40aa4ae1e7d118807, type: 2}
+  _isActivity: 0
+  _navigationButton: {fileID: 1485197157}
+  _statusText: {fileID: 1789021592}
 --- !u!1001 &1554342128
 PrefabInstance:
   m_ObjectHideFlags: 0

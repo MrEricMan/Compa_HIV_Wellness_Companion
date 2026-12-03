@@ -32,6 +32,19 @@ public class MainMenuFlow : MonoBehaviour
     public void CloseSettings() => settingsPanel.SetActive(false);
     public void ToggleSettings() => settingsPanel.SetActive(!settingsPanel.activeSelf);
 
+    public void SetSpanish(bool inSpanish) => DialogueLanguage.InSpanish = inSpanish;
+
+    public void ChooseEnglish()
+    {
+        SetSpanish(false);
+        OpenTutorial();
+    }
+
+    public void ChooseSpanish()
+    {
+        SetSpanish(true);
+        OpenTutorial();
+    }
 
     public void OpenTutorial()     => tutorialPanel.SetActive(true);
 

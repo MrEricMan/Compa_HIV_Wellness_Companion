@@ -20,9 +20,11 @@ public class PotluckManager : MonoBehaviour
     // Anyone can ask this: have all these minigames been won?
     public static bool AllWon(string[] ids)
     {
-        if (GameProgressManager.Instance == null) return false;
-        foreach (string id in ids)
-            if (!GameProgressManager.Instance.HasWonMinigame(id)) return false;
+        var progress = GameProgressManager.Instance;
+        if (progress == null || ids == null || ids.Length != GameProgressManager.RequiredIds.Length) return false;
+        var set = new System.Collections.Generic.HashSet<string>(ids);
+        foreach (string id in GameProgressManager.RequiredIds)
+            if (!set.Contains(id) || !progress.HasCompleted(id)) return false;
         return true;
     }
 

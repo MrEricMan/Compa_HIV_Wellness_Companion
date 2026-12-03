@@ -11,7 +11,9 @@ public class DialogueRunnerMiniGame3 : MonoBehaviour
     public class DialogueLine
     {
         public string speaker;
+        public string speakerSpanish;
         [TextArea(2, 4)] public string text;
+        [TextArea(2, 4)] public string textSpanish;
     }
 
     [Serializable]
@@ -79,6 +81,11 @@ public class DialogueRunnerMiniGame3 : MonoBehaviour
         jamiiArrow.SetActive(false);   // no arrow at the start
         infoPanel.SetActive(false);
         UseJamiiBubble();
+        if (GameProgressManager.Instance != null && GameProgressManager.Instance.HasPendingFollowUp(GameProgressManager.JamiiId))
+        {
+            StartCoroutine(ShowInfoPanel());
+            return;
+        }
         Play(stage1Lines, () => compaButton.SetActive(true), true);
     }
 
@@ -167,7 +174,11 @@ public class DialogueRunnerMiniGame3 : MonoBehaviour
     
     public void ReturnToMap()
     {
-    SceneManager.LoadScene(mapScene);
+        var progress = GameProgressManager.Instance;
+        if (progress == null || !progress.HasWonMinigame(GameProgressManager.JamiiId)) return;
+        if (!Application.CanStreamedLevelBeLoaded(mapScene)) return;
+        if (progress.HasPendingFollowUp(GameProgressManager.JamiiId) && !progress.FinishFollowUp(GameProgressManager.JamiiId)) return;
+        SceneManager.LoadScene(mapScene);
     }
     
 
@@ -199,10 +210,10 @@ public class DialogueRunnerMiniGame3 : MonoBehaviour
     {
         index++;
         string who = currentLines[index].speaker;
-        speakerText.text = who.ToUpper();
+        speakerText.text = DialogueLanguage.Select(who, currentLines[index].speakerSpanish).ToUpper();
         ApplyStyle(who);
         if (routine != null) StopCoroutine(routine);
-        routine = StartCoroutine(Type(currentLines[index].text));
+        routine = StartCoroutine(Type(DialogueLanguage.Select(currentLines[index].text, currentLines[index].textSpanish)));
     }
 
     // "You" = cream bubble, dark text. Everyone else = dark bubble, cream text.
