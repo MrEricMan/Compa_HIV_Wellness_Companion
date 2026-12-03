@@ -1508,14 +1508,14 @@ PrefabInstance:
       insertIndex: 0
       addedObject: {fileID: 779264622}
     - targetCorrespondingSourceObject: {fileID: 4208365219514754230, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
+      insertIndex: 1
+      addedObject: {fileID: 1699425088}
+    - targetCorrespondingSourceObject: {fileID: 4208365219514754230, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1852049907}
     - targetCorrespondingSourceObject: {fileID: 4208365219514754230, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1089029352}
-    - targetCorrespondingSourceObject: {fileID: 4208365219514754230, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1699425088}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c42865aaa6911534ba6e675f1685887d, type: 3}
 --- !u!1660057539 &9223372036854775807
