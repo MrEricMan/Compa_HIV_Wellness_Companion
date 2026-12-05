@@ -6,7 +6,7 @@ TextureImporter:
   serializedVersion: 13
   mipmaps:
     mipMapMode: 0
-    enableMipMap: 1
+    enableMipMap: 0
     sRGBTexture: 1
     linearTexture: 0
     fadeOut: 0
@@ -37,13 +37,13 @@ TextureImporter:
     filterMode: 1
     aniso: 1
     mipBias: 0
-    wrapU: 0
-    wrapV: 0
+    wrapU: 1
+    wrapV: 1
     wrapW: 0
-  nPOTScale: 1
+  nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 0
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -52,9 +52,9 @@ TextureImporter:
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
-  alphaIsTransparency: 0
+  alphaIsTransparency: 1
   spriteTessellationDetail: -1
-  textureType: 0
+  textureType: 8
   textureShape: 1
   singleChannelComponent: 0
   flipbookRows: 1
@@ -72,7 +72,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -95,12 +95,804 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: PacoSpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1266
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59249e4d8c9a83941819234ddc0b059b
+      internalID: -1092105223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 1266
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0fb012757fc1d74da5c7f302ead0982
+      internalID: 842510705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 1266
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48a976a964367fe4fac30415ff2ce24e
+      internalID: -1020813858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 1266
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4deb379b713ce2141a6e829a1f43783d
+      internalID: -1644801425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 2248
+        y: 1266
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e43066542f9cec4418f1d0ed8c02dfcd
+      internalID: 1499887481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 2810
+        y: 1266
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18bba151dfa8dab43bbab9895c9e73a8
+      internalID: 634527970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 3372
+        y: 1266
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b2c2134df85ed1418cda145308da874
+      internalID: 89365249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 3934
+        y: 1266
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46ee475bafb0a7f48a2a64a5668699f8
+      internalID: 673618880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 4496
+        y: 1266
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b298a5ede96a72a4ebb70e3373197859
+      internalID: 2057637840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 844
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 691c83cc19ae32a44b8cdfd9d7b038b3
+      internalID: -565693834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 844
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f19a100c92f51847917b513153a0304
+      internalID: -1345218666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 844
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 265b46d627b225646aaed5967ca1dd34
+      internalID: 1736119601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 844
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aa5b189ae3857f498624fa9bcc67ec3
+      internalID: 597544452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 2248
+        y: 844
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df631cc7ef8ac8f47abd0e2f382d23da
+      internalID: 1141122863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 2810
+        y: 844
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd86bd6bf339cce4da42a51d94504184
+      internalID: 814002644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 3372
+        y: 844
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21e93f106733c1742b9277de6b28cb97
+      internalID: -1230349968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 3934
+        y: 844
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f36d9c0eb8d14c742b94efcfa57fc55b
+      internalID: 1248747064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 4496
+        y: 844
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cf083ad38486234e8b336c067859daf
+      internalID: 1797154999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 422
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ec6c8db730c437428344a997794d6de
+      internalID: 1371973275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 422
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d8a373a4f939194dac3b6800b01f55c
+      internalID: 1970257448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 422
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e37ea064412de94dac9709ad0dc4413
+      internalID: 190156656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 422
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3352e2d09b7a1404ab3bb5185c3462a4
+      internalID: -881265223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 2248
+        y: 422
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba7d0b934ac8312409f48265b34a090b
+      internalID: 1589343272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 2810
+        y: 422
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f916831cfdfb904993b143b8a9b6637
+      internalID: 2091182060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 3372
+        y: 422
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7984dbcd86d04c4d9a97de873246d72
+      internalID: 315632306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 3934
+        y: 422
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2517ca1bc5f467d439a5bcae22cf7db5
+      internalID: 2061821995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 4496
+        y: 422
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99aab7844dfede1478482712608da6b4
+      internalID: -1400887404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d51d7e4a7a5332d448684c4cb1cb63fa
+      internalID: -321272703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 0
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81c0af697f083574fa114b3e1eb42e47
+      internalID: 208688733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 0
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63542e55117752b4daf34d778a8f7b0c
+      internalID: 945614046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 1686
+        y: 0
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 106ba72a8c8ad82449ccf5859fbec4b3
+      internalID: -1801940248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 2248
+        y: 0
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dfe7970fc4e8684ca0669e70d890a0d
+      internalID: -618507357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_32
+      rect:
+        serializedVersion: 2
+        x: 2810
+        y: 0
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 219c5c4bae21d6345a5eb3a1e39db1ef
+      internalID: -2064946209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_33
+      rect:
+        serializedVersion: 2
+        x: 3372
+        y: 0
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4650e0a3a6028a4ab42a518e7d5dc25
+      internalID: -214617269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_34
+      rect:
+        serializedVersion: 2
+        x: 3934
+        y: 0
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d9ace163b9a2bf419d860e4ae3b91bf
+      internalID: 77863563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PacoSpriteSheet_35
+      rect:
+        serializedVersion: 2
+        x: 4496
+        y: 0
+        width: 562
+        height: 422
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f65f7ad6a915f764cbc00e8bdadc7bf4
+      internalID: -1341176408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 4f4470b898b55f94caa61b5c9f78a24b
     internalID: 0
     vertices: []
     indices: 
@@ -108,8 +900,46 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
-    nameFileIdTable: {}
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":9.0,"y":4.0},"gridSpriteSize":{"x":562.0,"y":422.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      PacoSpriteSheet_0: -1092105223
+      PacoSpriteSheet_1: 842510705
+      PacoSpriteSheet_10: -1345218666
+      PacoSpriteSheet_11: 1736119601
+      PacoSpriteSheet_12: 597544452
+      PacoSpriteSheet_13: 1141122863
+      PacoSpriteSheet_14: 814002644
+      PacoSpriteSheet_15: -1230349968
+      PacoSpriteSheet_16: 1248747064
+      PacoSpriteSheet_17: 1797154999
+      PacoSpriteSheet_18: 1371973275
+      PacoSpriteSheet_19: 1970257448
+      PacoSpriteSheet_2: -1020813858
+      PacoSpriteSheet_20: 190156656
+      PacoSpriteSheet_21: -881265223
+      PacoSpriteSheet_22: 1589343272
+      PacoSpriteSheet_23: 2091182060
+      PacoSpriteSheet_24: 315632306
+      PacoSpriteSheet_25: 2061821995
+      PacoSpriteSheet_26: -1400887404
+      PacoSpriteSheet_27: -321272703
+      PacoSpriteSheet_28: 208688733
+      PacoSpriteSheet_29: 945614046
+      PacoSpriteSheet_3: -1644801425
+      PacoSpriteSheet_30: -1801940248
+      PacoSpriteSheet_31: -618507357
+      PacoSpriteSheet_32: -2064946209
+      PacoSpriteSheet_33: -214617269
+      PacoSpriteSheet_34: 77863563
+      PacoSpriteSheet_35: -1341176408
+      PacoSpriteSheet_4: 1499887481
+      PacoSpriteSheet_5: 634527970
+      PacoSpriteSheet_6: 89365249
+      PacoSpriteSheet_7: 673618880
+      PacoSpriteSheet_8: 2057637840
+      PacoSpriteSheet_9: -565693834
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
