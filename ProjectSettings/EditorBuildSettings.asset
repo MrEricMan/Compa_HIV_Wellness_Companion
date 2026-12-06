@@ -6,32 +6,59 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
-  - enabled: 1
-    path: Assets/Scenes/NPCInteractionScene.unity
-    guid: 66abf79730d734b4c8b4d5980fdaa411
-  - enabled: 1
-    path: Assets/Scenes/BubblePopMinigameScene.unity
-    guid: 0a8e8dd1d582c1042a37c009c952a5f2
+    path: Assets/Scenes/MainMenu.unity
+    guid: 76111e80cbfe43a408e43754e7fdfac5
   - enabled: 1
     path: Assets/Scenes/APTCenterScene.unity
     guid: 012e7e8c970633f47a126477000b3343
   - enabled: 1
+    path: Assets/Scenes/LobbyScene.unity
+    guid: b38714769bb2df24d894033972a22408
+  - enabled: 1
+    path: Assets/Scenes/Elevator.unity
+    guid: bf7ca7b43bd1aa74a99d6bd97187bd28
+  - enabled: 1
+    path: Assets/Scenes/NPCInteractionScene.unity
+    guid: 66abf79730d734b4c8b4d5980fdaa411
+  - enabled: 0
     path: Assets/Scenes/InteractionPrototype.unity
     guid: e0275eeff86d0444c84360e06d2ffadb
   - enabled: 1
-    path: Assets/Scenes/MainMenu.unity
-    guid: 76111e80cbfe43a408e43754e7fdfac5
-  - enabled: 1
-    path: Assets/Scenes/LobbyScene.unity
-    guid: b38714769bb2df24d894033972a22408
+    path: Assets/Scenes/BubblePopMinigameScene.unity
+    guid: 0a8e8dd1d582c1042a37c009c952a5f2
   - enabled: 1
     path: Assets/Scenes/PlayerRoom.unity
     guid: da2740380e1508041896ab5b7c69c0fb
   - enabled: 1
-    path: Assets/Scenes/Elevator.unity
-    guid: bf7ca7b43bd1aa74a99d6bd97187bd28
+    path: Assets/Scenes/MiniGameThree.unity
+    guid: f937d95a1a435e34cbc8b0632e670eee
+  - enabled: 1
+    path: Assets/Scenes/PotluckParkScene.unity
+    guid: fe8d2194be25f3e4d9df1464bea2695b
+  - enabled: 1
+    path: Assets/Scenes/MinigameTwo.unity
+    guid: 250341f46bd17b84ebb8dd4f1ce0bc49
+  - enabled: 1
+    path: Assets/Scenes/ElenaRoom.unity
+    guid: c9a4450c962d02544a65267182e1158f
+  - enabled: 1
+    path: Assets/Scenes/JamiiRoom.unity
+    guid: 7ea5394ec389654479bd73ac20d630af
+  - enabled: 1
+    path: Assets/Scenes/AdelinaRoom.unity
+    guid: dbedce4efc4711548ba4fae885417aaf
+  - enabled: 1
+    path: Assets/Scenes/PacoRoom.unity
+    guid: ca1f36a9a886400488cae9b686616469
+  - enabled: 1
+    path: Assets/Scenes/MiniGameFour.unity
+    guid: df88041b3b246154580ecb0fb529206c
+  - enabled: 1
+    path: Assets/Scenes/MiniGameFive.unity
+    guid: 77dee6042dccf324ebd54e8ac1a414b9
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
