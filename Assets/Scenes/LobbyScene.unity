@@ -1537,8 +1537,8 @@ Light:
   serializedVersion: 12
   m_Type: 0
   m_Color: {r: 0.93710685, g: 0.93710685, b: 0.5392784, a: 1}
-  m_Intensity: 29.19
-  m_Range: 18.82
+  m_Intensity: 26.86
+  m_Range: 468.9
   m_SpotAngle: 40
   m_InnerSpotAngle: 21.80208
   m_CookieSize2D: {x: 0.5, y: 0.5}
@@ -7040,7 +7040,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -6246118132771339025, guid: 5c692689ba508f545a171550f66bbeff, type: 3}
       propertyPath: m_Range
-      value: 90
+      value: 78.9
       objectReference: {fileID: 0}
     - target: {fileID: -6246118132771339025, guid: 5c692689ba508f545a171550f66bbeff, type: 3}
       propertyPath: m_Color.b
@@ -7056,7 +7056,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -6246118132771339025, guid: 5c692689ba508f545a171550f66bbeff, type: 3}
       propertyPath: m_Intensity
-      value: 7.9
+      value: 5.87
       objectReference: {fileID: 0}
     - target: {fileID: -6246118132771339025, guid: 5c692689ba508f545a171550f66bbeff, type: 3}
       propertyPath: m_Shadows.m_Type
