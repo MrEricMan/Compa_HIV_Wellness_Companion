@@ -3,7 +3,97 @@ guid: 5c692689ba508f545a171550f66bbeff
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CommunityBoard_MAt
+    second: {fileID: 2100000, guid: f35b03d82cb184144a6d2f59e4d0c3bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Elevator_2_mat
+    second: {fileID: 2100000, guid: aba8fe2d7a6bd744f984e6cbfadf0758, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Elevator_Door_mat
+    second: {fileID: 2100000, guid: a2fdfab31963cc64d8416777dc9fe6f7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lobby
+    second: {fileID: 2100000, guid: f6d56824c23bdfe48bf7e4c5ec2cbb12, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: big_couch_mat
+    second: {fileID: 2100000, guid: 3692877adab96524090bae1c2938bc22, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: black
+    second: {fileID: 2100000, guid: 9b4e4a3716f3110438ae3a948ef38174, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: carpet_mat
+    second: {fileID: 2100000, guid: c387c44f801373a4292a03eb9b5d612f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: coffee_table_mat
+    second: {fileID: 2100000, guid: 22005c55e64c98f45a845134ec75089a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: curtain_mat
+    second: {fileID: 2100000, guid: b7ccd69a4595ae04f8f46bb7202f53f7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: desk_mat
+    second: {fileID: 2100000, guid: 22005c55e64c98f45a845134ec75089a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: green1
+    second: {fileID: 2100000, guid: aef0745d1512f244ba8f7a74804b12ba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: green2
+    second: {fileID: 2100000, guid: aef0745d1512f244ba8f7a74804b12ba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: hinge_mat
+    second: {fileID: 2100000, guid: b40ac4a0c47e3b44bae69d00eb5b5693, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: little_door_mat
+    second: {fileID: 2100000, guid: a2a63fad971d8384cb5a1c2fe1f0af1c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: poster3_mat
+    second: {fileID: 2100000, guid: 1e5da0996096312469a5e0dbcf8aafc6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: small_couch_mat
+    second: {fileID: 2100000, guid: 278d04bdac2b0314b905718c79478325, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: top_light_mat
+    second: {fileID: 2100000, guid: f26496818c1c8274bbc1f541974ecdf4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: yellow
+    second: {fileID: 2100000, guid: 939eabbe574eff748af21205fe247dfd, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
