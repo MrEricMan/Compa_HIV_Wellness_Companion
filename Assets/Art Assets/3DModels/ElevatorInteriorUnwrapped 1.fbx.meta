@@ -3,7 +3,52 @@ guid: cfb914f35bc6c2b4390725095c5b19d1
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DownArrow_Mat
+    second: {fileID: 2100000, guid: e63c5825055078743a8923779be600f3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ElevatorDoor_Mat
+    second: {fileID: 2100000, guid: bd09d2b1478e6ee4f98092647078f566, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ElevatorMat
+    second: {fileID: 2100000, guid: b50b3af5aa2024c4ab48c966d34374fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ElevatorPanel_Mat
+    second: {fileID: 2100000, guid: 4e95d0061d20a904a82125dfc4a614a9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Handles_mat
+    second: {fileID: 2100000, guid: b0bb927a1d1c4b548b33a7efb2aeb8eb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Panel1_Mat
+    second: {fileID: 2100000, guid: 69cd420c4d4d99745b2b9eb300210ab9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Poster1_Mat
+    second: {fileID: 2100000, guid: 301826f02e3be9d458d8c3df61ea8843, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Poster2_mat
+    second: {fileID: 2100000, guid: 301826f02e3be9d458d8c3df61ea8843, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: UpArrow_mat
+    second: {fileID: 2100000, guid: 86d94d7c70ade2244868bc975adf0e7a, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

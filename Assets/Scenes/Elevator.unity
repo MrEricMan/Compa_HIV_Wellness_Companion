@@ -3482,7 +3482,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -5545429240754616033, guid: cfb914f35bc6c2b4390725095c5b19d1, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -5545429240754616033, guid: cfb914f35bc6c2b4390725095c5b19d1, type: 3}
       propertyPath: m_StaticEditorFlags
