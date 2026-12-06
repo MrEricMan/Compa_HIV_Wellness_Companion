@@ -175,7 +175,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.9372549, g: 0.7529412, b: 0.54901963, a: 0.392}
+  m_Color: {r: 0.9372549, g: 0.7529412, b: 0.54901963, a: 0.3764706}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -645,8 +645,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 88.9}
-  m_SizeDelta: {x: 260, y: 80}
+  m_AnchoredPosition: {x: 0, y: 75.95}
+  m_SizeDelta: {x: 350, y: 90}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &235586249
 MonoBehaviour:
@@ -724,8 +724,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 21300000, guid: 3d73a3c0617365d49adef21b98e99b70, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -1750,11 +1750,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e6168b3d965de8d4d92337afb265dee4, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -488.47
+      value: -487.3
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e6168b3d965de8d4d92337afb265dee4, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -2.9161806
+      value: -7.2
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: e6168b3d965de8d4d92337afb265dee4, type: 3}
       propertyPath: m_LocalRotation.w
@@ -3407,7 +3407,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
-  m_BackGroundColor: {r: 1, g: 0.9607843, b: 0.88235295, a: 1}
+  m_BackGroundColor: {r: 1, g: 0.9607843, b: 0.88235295, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -3536,7 +3536,7 @@ RectTransform:
   m_GameObject: {fileID: 943584711}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.7, y: 0.7, z: 0.7}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 84887518}
@@ -3600,7 +3600,7 @@ MonoBehaviour:
   pulseSpeed: 2
   bobAmount: 8
   reduceMotion: 0
-  pressScale: 1.3
+  pressScale: 0.8
   pressDuration: 0.35
   onLogoPressed:
     m_PersistentCalls:
