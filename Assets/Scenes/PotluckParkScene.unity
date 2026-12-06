@@ -592,10 +592,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1980, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -703,23 +703,23 @@ MonoBehaviour:
       la misma mesa, la misma gente, platos nuevos cada vez."
   styles:
   - speaker: Kai
-    bubbleColor: {r: 0.18431373, g: 0.30980393, b: 0.33333334, a: 0}
-    textColor: {r: 0.91764706, g: 0.87058824, b: 0.78431374, a: 0}
+    bubbleColor: {r: 0.18431373, g: 0.30980393, b: 0.33333334, a: 1}
+    textColor: {r: 0.91764706, g: 0.87058824, b: 0.78431374, a: 1}
   - speaker: Compa
-    bubbleColor: {r: 0.12156863, g: 0.18039216, b: 0.2, a: 0}
-    textColor: {r: 0.91764706, g: 0.87058824, b: 0.78431374, a: 0}
+    bubbleColor: {r: 0.12156863, g: 0.18039216, b: 0.2, a: 1}
+    textColor: {r: 0.91764706, g: 0.87058824, b: 0.78431374, a: 1}
   - speaker: Jamii
-    bubbleColor: {r: 0.6509804, g: 0.24705882, b: 0.15686275, a: 0}
-    textColor: {r: 1, g: 1, b: 1, a: 0}
+    bubbleColor: {r: 0.6509804, g: 0.24705882, b: 0.15686275, a: 1}
+    textColor: {r: 1, g: 1, b: 1, a: 1}
   - speaker: Abue Lili
-    bubbleColor: {r: 0.5803922, g: 0.64705884, b: 0.49803922, a: 0}
-    textColor: {r: 0.12156863, g: 0.18039216, b: 0.2, a: 0}
+    bubbleColor: {r: 0.5803922, g: 0.64705884, b: 0.49803922, a: 1}
+    textColor: {r: 0.12156863, g: 0.18039216, b: 0.2, a: 1}
   - speaker: Elena
-    bubbleColor: {r: 0.93333334, g: 0.7529412, b: 0.54509807, a: 0}
-    textColor: {r: 0.12156863, g: 0.18039216, b: 0.2, a: 0}
+    bubbleColor: {r: 0.93333334, g: 0.7529412, b: 0.54509807, a: 1}
+    textColor: {r: 0.12156863, g: 0.18039216, b: 0.2, a: 1}
   - speaker: Paco
-    bubbleColor: {r: 0.9411765, g: 0.75686276, b: 0.69411767, a: 0}
-    textColor: {r: 0.12156863, g: 0.18039216, b: 0.2, a: 0}
+    bubbleColor: {r: 0.9411765, g: 0.75686276, b: 0.69411767, a: 1}
+    textColor: {r: 0.12156863, g: 0.18039216, b: 0.2, a: 1}
   defaultStyle:
     speaker: 
     bubbleColor: {r: 1, g: 1, b: 1, a: 1}
@@ -729,8 +729,7 @@ MonoBehaviour:
   holdAfterLine: 1.2
   extraHoldPerChar: 0.015
   endDelay: 1.5
-  loadSceneAtEnd: 1
-  nextScene: PotluckEndScene
+  hideBubbleAtEnd: 1
   onFinished:
     m_PersistentCalls:
       m_Calls: []
@@ -2024,10 +2023,10 @@ MonoBehaviour:
   - AdelinaInvited
   - PacoInvited
   mapScene: APTCenterScene
-  endScene: PotluckEndScene
+  endScene: PotluckParkScene
   autoStartEnding: 0
   delayBeforeEnding: 3
-  testAllInvited: 0
+  testAllInvited: 1
 --- !u!4 &1728406990
 Transform:
   m_ObjectHideFlags: 0
