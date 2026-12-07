@@ -3807,7 +3807,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &782886707
 Transform:
   m_ObjectHideFlags: 0
@@ -4713,9 +4713,9 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1063739536}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -7.8965273}
-  m_LocalScale: {x: 0.004472002, y: 0.004472002, z: 0.004472002}
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: -0.00000004371139}
+  m_LocalPosition: {x: 0, y: 0, z: -7.4994755}
+  m_LocalScale: {x: 0.004133333, y: 0.004133333, z: 0.004133333}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1374797854}
@@ -7204,7 +7204,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6008637142914182705, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7042418261991662957, guid: cfee70bf0f0f69b4cbff59fa7a3bab4d, type: 3}
       propertyPath: m_AnchorMax.y
