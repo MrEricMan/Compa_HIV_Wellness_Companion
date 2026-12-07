@@ -3,6 +3,8 @@ using UnityEngine;
 public class LobbyDayController : MonoBehaviour
 {
     [Header("Lobby NPCs")]
+    [Tooltip("Off = the lobby has no NPCs on day 1 (Compa) or day 2 (Kai). Turn on to bring them back.")]
+    [SerializeField] private bool _showLobbyNpcs = false;
     [SerializeField] private GameObject _compaNpc;
     [SerializeField] private GameObject _kaiNpc;
 
@@ -57,8 +59,8 @@ public class LobbyDayController : MonoBehaviour
     private void ApplyDay(int day)
     {
         CloseDialogue();
-        _compaNpc.SetActive(day == 1);
-        _kaiNpc.SetActive(day == 2);
+        _compaNpc.SetActive(_showLobbyNpcs && day == 1);
+        _kaiNpc.SetActive(_showLobbyNpcs && day == 2);
     }
 
     public void OpenCompaDialogue()

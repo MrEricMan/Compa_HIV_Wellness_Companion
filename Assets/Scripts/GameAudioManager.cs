@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
@@ -199,10 +200,16 @@ public class GameAudioManager : MonoBehaviour
         }
     }
 
+    /// <summary>What the click detector did last (for debugging).</summary>
+    public string DebugLastClick { get; private set; } = "none";
+
     private void Update()
     {
-        UpdateMusic();
-        UpdateClickSfx();
+        // Music and click detection are isolated so a problem in one can never silence the other.
+        try { UpdateMusic(); }
+        catch (System.Exception e) { Debug.LogException(e, this); }
+        try { UpdateClickSfx(); }
+        catch (System.Exception e) { DebugLastClick = "error: " + e.Message; Debug.LogException(e, this); }
     }
 
     private void UpdateMusic()
@@ -340,15 +347,46 @@ public class GameAudioManager : MonoBehaviour
         foreach (var pair in _loops) if (pair.Value != null && pair.Value.isPlaying) pair.Value.volume = scale;
     }
 
+    // ---------------------------------------------------------------- debug overlay (F10)
+
+    private bool _showDebug;
+
+    private void OnGUI()
+    {
+        var keyboard = Keyboard.current;
+        if (keyboard != null && Event.current.type == EventType.Layout && keyboard.f10Key.wasPressedThisFrame) _showDebug = !_showDebug;
+        if (!_showDebug) return;
+        var prefs = AudioPreferences.Instance;
+        string text = "AUDIO DEBUG (F10 to hide)\nscene: " + SceneManager.GetActiveScene().name
+            + "\nlast click: " + DebugLastClick
+            + "\nSFX source playing: " + _sfxSource.isPlaying + "  enabled: " + _sfxSource.enabled
+            + "\nlistener volume: " + AudioListener.volume + "  paused: " + AudioListener.pause
+            + "\nprefs sfx/music/master: " + (prefs != null ? prefs.SfxVolume + "/" + prefs.MusicVolume + "/" + prefs.MasterVolume + " muted=" + prefs.Muted : "no prefs")
+            + "\ntimeScale: " + Time.timeScale
+            + "\nEventSystems: " + Object.FindObjectsByType<EventSystem>(FindObjectsSortMode.None).Length
+            + "  AudioListeners: " + Object.FindObjectsByType<AudioListener>(FindObjectsSortMode.None).Length;
+        GUI.Box(new Rect(10, 10, 520, 170), text);
+    }
+
     // ---------------------------------------------------------------- ui clicks
 
     private void UpdateClickSfx()
     {
-        if (!PointerInput.PressedThisFrame) return;
-        var system = EventSystem.current;
-        if (system == null) return;
+        // Read the mouse and touchscreen directly so a stale "last used pointer" can never hide a click.
+        bool pressed = false;
+        Vector2 position = default;
+        var mouse = Mouse.current;
+        if (mouse != null && mouse.leftButton.wasPressedThisFrame) { pressed = true; position = mouse.position.ReadValue(); }
+        var touch = Touchscreen.current;
+        if (!pressed && touch != null && touch.primaryTouch.press.wasPressedThisFrame) { pressed = true; position = touch.primaryTouch.position.ReadValue(); }
+        if (!pressed && PointerInput.PressedThisFrame) { pressed = true; position = PointerInput.Position; }
+        if (!pressed) return;
 
-        var data = new PointerEventData(system) { position = PointerInput.Position };
+        var system = EventSystem.current;
+        if (system == null) system = Object.FindFirstObjectByType<EventSystem>();
+        if (system == null) { DebugLastClick = "press but no EventSystem"; return; }
+
+        var data = new PointerEventData(system) { position = position };
         _hits.Clear();
         system.RaycastAll(data, _hits);
         foreach (var hit in _hits)
@@ -356,12 +394,14 @@ public class GameAudioManager : MonoBehaviour
             var button = hit.gameObject.GetComponentInParent<Button>();
             if (button != null)
             {
+                DebugLastClick = "button " + button.name + (button.IsInteractable() ? " -> click" : " (not interactable)");
                 if (button.IsInteractable())
                     Play(SceneManager.GetActiveScene().name == elevatorScene ? Sfx.ElevatorButton : Sfx.ButtonClick);
                 return;
             }
             // The first UI element hit that is not part of a button blocks anything behind it.
-            if (hit.gameObject.GetComponentInParent<Selectable>() != null) return;
+            if (hit.gameObject.GetComponentInParent<Selectable>() != null) { DebugLastClick = "blocked by " + hit.gameObject.name; return; }
         }
+        DebugLastClick = "press hit " + _hits.Count + " ui objects, none a button";
     }
 }
