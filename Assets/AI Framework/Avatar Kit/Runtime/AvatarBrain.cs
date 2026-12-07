@@ -1,6 +1,8 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using TMPro;
+using UnityEngine.UI;
 using UnityEngine;
 
 /// <summary>
@@ -63,18 +65,10 @@ public class AvatarBrain : MonoBehaviour
              "no sound. Good for: a busy or loud place, and people who can not talk out loud.")]
     public ChatMode startMode = ChatMode.Ask;
     [Tooltip("Show the small button that changes between Talk and Text while the app runs.")]
-    public bool allowModeSwitch = true;
-    [Tooltip("HOW SHE TALKS WITH YOU, in Talk mode.\n\n" +
-             "THREE CALLS -- hold the button, speak, let go. Then 3 trips to the internet: ears (speech to text), " +
-             "brain (chat), voice (text to speech). There is a wait after each turn. " +
-             "Good for: learning how an AI avatar works (you can see each step), the best voice quality, " +
-             "a weak connection, and knowledge notes on every answer.\n\n" +
-             "LIVE -- one open line. Your voice goes up and her voice comes down at the same time. " +
-             "Fast, no button, and you can talk over her to cut in. Needs an AvatarLive component. " +
-             "Good for: a real back-and-forth conversation. It costs more for each minute.")]
+
     public TalkEngine talkEngine = TalkEngine.ThreeCalls;
     [Tooltip("Text mode: ALSO say the reply out loud. Off = silent, for a busy place.")]
-    public bool textModeSpeaksAloud = false;
+    public bool textModeSpeaksAloud = true;
     [Tooltip("Text mode: look things up in the knowledge notes before she answers.")]
     public bool textModeUsesKnowledge = true;
 
@@ -86,78 +80,9 @@ public class AvatarBrain : MonoBehaviour
 
     [Header("Behaviour")]
     public bool greetOnStart = true;
-    public bool showUI = true;
     [Tooltip("Show which knowledge chunks answered the last question. 'It " +
              "runs' and 'it works' are different claims -- this panel tells " +
              "them apart.")]
-    public bool showKnowledgePanel = true;
-    [Tooltip("The full-reply box at the bottom. AvatarSpeechBubble turns this off and shows the words by her head instead.")]
-    public bool showReplyBox = true;
-
-    /// <summary>Every colour, size and word of the on-screen UI.</summary>
-    [Serializable]
-    public class Look
-    {
-        [Header("Size and font")]
-        [Tooltip("Make the UI bigger on sharp phone screens by itself.")]
-        public bool growOnPhones = true;
-        [Range(0.5f, 3f)] public float size = 1f;
-        [Tooltip("Any font you imported (.ttf / .otf). Empty = Unity's built-in font.")]
-        public Font font;
-        [Range(10, 40)] public int fontSize = 16;
-        public Color textColor = Color.white;
-        public Color faintTextColor = new Color(0.75f, 0.78f, 0.8f);
-
-        [Header("Start screen (the chooser)")]
-        public string chooserTitle = "How do you want to chat?";
-        public string talkTitle = "TALK";
-        [TextArea(1, 3)] public string talkNote = "Speak and listen.\nFor a quiet place.";
-        public string textTitle = "TEXT";
-        [TextArea(1, 3)] public string textNote = "Type and read. No sound.\nFor a busy place.";
-        public Color screenDim = new Color(0f, 0f, 0f, 0.6f);
-        public Color cardColor = new Color(0.16f, 0.18f, 0.24f, 0.96f);
-        public Color cardTextColor = Color.white;
-        public Vector2 cardSize = new Vector2(230f, 140f);
-
-        [Header("Talk button")]
-        public Vector2 talkButtonSize = new Vector2(300f, 60f);
-        public Color talkButtonColor = new Color(0.16f, 0.18f, 0.24f, 0.92f);
-        public Color talkButtonActiveColor = new Color(0.2f, 0.55f, 0.42f, 0.95f);
-        public Color talkButtonTextColor = Color.white;
-        public string idleLabel = "HOLD to talk  (or hold SPACE)";
-        public string listeningLabel = "listening -- release to send";
-        public string thinkingLabel = "thinking...";
-        public string speakingLabel = "speaking (hold to interrupt)";
-        public string liveIdleLabel = "just talk  (tap to hush her)";
-        public string liveSpeakingLabel = "speaking -- talk over her, or tap";
-
-        [Header("Text box")]
-        public string typeHint = "type here...";
-        public string sendLabel = "Send";
-        public Color textBoxColor = new Color(0.1f, 0.11f, 0.14f, 0.95f);
-        public Color typedTextColor = Color.white;
-        public Color sendButtonColor = new Color(0.2f, 0.45f, 0.75f, 0.95f);
-        public float textBoxWidth = 420f;
-
-        [Header("Reply box and mode button")]
-        public Color replyBoxColor = new Color(0.1f, 0.11f, 0.14f, 0.9f);
-        public Color replyTextColor = Color.white;
-        public Color yourWordsColor = new Color(0.85f, 0.9f, 1f, 0.9f);
-        public string talkModeLabel = "TALK mode  -  tap for Text";
-        public string textModeLabel = "TEXT mode  -  tap for Talk";
-        public Color modeButtonColor = new Color(0.16f, 0.18f, 0.24f, 0.9f);
-
-        [Header("Small read-outs")]
-        [Tooltip("Top-right corner: which API key each call uses, as it happens.")]
-        public bool showWhichKey = true;
-        public Color whichKeyColor = new Color(0.9f, 0.9f, 0.95f, 0.85f);
-        public Color liveLineColor = new Color(0.72f, 0.96f, 0.86f, 0.9f);
-        public bool showStatus = true;
-        public bool showMemoryCount = true;
-    }
-
-    [Header("LOOK AND WORDS -- restyle the UI here, no code")]
-    public Look look = new Look();
 
     /// <summary>The line she is saying (or just said). AvatarSpeechBubble reads this.</summary>
     public string LastReply { get { return _lastReply; } }
@@ -213,6 +138,27 @@ public class AvatarBrain : MonoBehaviour
 #if ENABLE_INPUT_SYSTEM
     UnityEngine.InputSystem.Keyboard _keysHooked;
 #endif
+
+    [Header("Custom Canvas UI")]
+    [SerializeField] private GameObject listeningStatus;
+    [SerializeField] private GameObject thinkingStatus;
+    [SerializeField] private GameObject speakingStatus;
+
+    [SerializeField] private TMP_InputField textInputField;
+    [SerializeField] private GameObject holdToTalkButton;
+    [SerializeField] private UnityEngine.UI.Button sendButton;
+    
+    [Header("NPC Response UI")]
+    [SerializeField] private GameObject npcSpeechPanel;
+    [SerializeField] private TMP_Text npcResponseText;
+
+    private const string phoneKeyboardPlaceholder = "type here...";
+    private bool canvasButtonHeld;
+    private bool settingInputFromCode;
+    public bool showReplyBox = true;
+    TalkEngine _activeTalkEngine = TalkEngine.ThreeCalls;
+    
+    
 
     // ================================================================= start
 
@@ -289,6 +235,15 @@ public class AvatarBrain : MonoBehaviour
         if (first == ChatMode.Ask && UnityEngine.XR.XRSettings.isDeviceActive) first = ChatMode.Talk;  // no flat screen to tap in a headset
         if (first == ChatMode.Talk && _micMissing) first = ChatMode.Text;
         if (first != ChatMode.Ask) ChooseMode(first);
+
+        if (npcSpeechPanel != null) {npcSpeechPanel.SetActive(false);}
+
+        // Detect when the player starts typing
+        if (textInputField != null)
+        {
+            textInputField.onValueChanged.RemoveListener(OnTextFieldChanged);
+            textInputField.onValueChanged.AddListener(OnTextFieldChanged);
+        }
     }
 
     bool MemoryOn { get { return memory != null && memory.isActiveAndEnabled; } }
@@ -312,10 +267,11 @@ public class AvatarBrain : MonoBehaviour
     public void ChooseMode(ChatMode m)
     {
         if (m == ChatMode.Ask || _state == State.Error) return;
-        if (_booted && m == _mode) return;
+        if (_booted && m == _mode && (m != ChatMode.Talk || _activeTalkEngine == talkEngine)) {return;}
+
         if (m == ChatMode.Talk && _micMissing)
         {
-            _status = "No microphone found, so Talk mode is off.";
+            _status = "No microphone found, so Talk mode is off";
             return;
         }
 
@@ -323,10 +279,12 @@ public class AvatarBrain : MonoBehaviour
         if (live != null && live.Connected) live.Disconnect();
         if (_recording != null) { Microphone.End(_mic); _recording = null; }
         if (voice != null) voice.Stop();
+
         _typed = ""; _typing = false; _buttonHeld = false;
         _state = State.Idle; _status = "";
-
         _mode = m;
+        _activeTalkEngine = talkEngine;
+
         Debug.Log("[AvatarKit] mode: " + (m == ChatMode.Text ? "TEXT (type and read)" :
                   LiveActive ? "TALK, live line" : "TALK, three calls"));
         if (m == ChatMode.Talk && talkEngine == TalkEngine.Live && !LiveActive)
@@ -395,15 +353,14 @@ public class AvatarBrain : MonoBehaviour
 
         HookKeyboard();
         UpdatePhoneKeyboard();
-
-        Vector2 at; bool down, heldPointer;
-        ReadPointer(out at, out down, out heldPointer);
-        if (down) OnPress(at);
-        if (!heldPointer) _buttonHeld = false;
+        UpdateSpeechBubbleVisibility();
 
         if (_mode == ChatMode.Ask) return;                  // waiting on the chooser
 
-        bool held = !TextMode && !_typing && (_buttonHeld || TalkKeyHeld());
+        bool held = talkEngine == TalkEngine.ThreeCalls &&
+            !TextMode &&
+            !_typing &&
+            (_buttonHeld || canvasButtonHeld || TalkKeyHeld());
 
         if (TextMode) { /* no microphone in Text mode */ }
         else if (LiveActive) UpdateLive(held);
@@ -429,6 +386,27 @@ public class AvatarBrain : MonoBehaviour
         }
     }
 
+    void LateUpdate()
+    {
+        if (listeningStatus != null)
+            listeningStatus.SetActive(_state == State.Recording);
+
+        if (thinkingStatus != null)
+            thinkingStatus.SetActive(_state == State.Thinking);
+
+        if (speakingStatus != null)
+            speakingStatus.SetActive(_state == State.Speaking);
+
+        if (holdToTalkButton != null)
+            holdToTalkButton.SetActive(true);
+
+        if (textInputField != null)
+            textInputField.gameObject.SetActive(true);
+
+        if (sendButton != null)
+            sendButton.gameObject.SetActive(true);
+    }
+
     /// <summary>Hush her.</summary>
     public void Interrupt()
     {
@@ -451,6 +429,21 @@ public class AvatarBrain : MonoBehaviour
 #else
         return false;
 #endif
+    }
+
+    public void PressToTalk()
+    {
+        if (_micMissing)
+        {
+            Debug.LogError("[Microphone Button] No microphone detected.");
+            return;
+        }
+
+        // Switch to Live speech-to-speech mode
+        talkEngine = TalkEngine.Live;
+        ChooseMode(ChatMode.Talk);
+
+        Debug.Log("[Microphone Button] Mode: " + _mode + ", Engine: " + talkEngine + ", LiveActive: " + LiveActive);
     }
 
     // ============================================================ three calls
@@ -517,8 +510,12 @@ public class AvatarBrain : MonoBehaviour
 
         if (string.IsNullOrWhiteSpace(heard))
         {
-            _status = "didn't catch that"; _state = State.Idle; yield break;
+            _status = "didn't catch that";
+            _state = State.Idle;
+            yield break;
         }
+
+        if (textInputField != null) {SetInputFieldText(heard.Trim());}
         yield return StartCoroutine(RunTurnFromText(heard));
     }
 
@@ -598,6 +595,8 @@ public class AvatarBrain : MonoBehaviour
 
     IEnumerator SpeakLine(string line)
     {
+        DisplayNPCReply(line);
+
         if (KeepBubbleUp)
         {
             // Silent Text mode: her words go in the bubble. No voice call at all.
@@ -669,6 +668,8 @@ public class AvatarBrain : MonoBehaviour
         yield return StartCoroutine(live.Connect(LivePrompt(), first, e => error = e));
         if (error != null) { Fail(error); yield break; }
 
+        Debug.Log("[AvatarKit] Live connection result: " + live.Connected);
+
         _state = State.Idle;
         _status = "";
     }
@@ -706,6 +707,7 @@ public class AvatarBrain : MonoBehaviour
         if (!anyWord) return;
 
         _lastUser = heard.Trim();
+        if (textInputField != null) {SetInputFieldText(_lastUser);}
         _livePendingUser = _lastUser;
         _liveThinking = true;
     }
@@ -713,9 +715,8 @@ public class AvatarBrain : MonoBehaviour
     void OnLiveAgent(string reply)
     {
         _liveThinking = false;
-        // Some agent brains wrap the line in tags like <Name>...</Name>. Take them off.
-        _lastReply = System.Text.RegularExpressions.Regex.Replace(reply, "</?[A-Za-z][^>]*>", "").Trim();
-        if (bubble != null) bubble.Show(_lastReply, Mathf.Max(1.5f, WordCount(_lastReply) * 0.33f));
+
+        DisplayNPCReply(reply);
 
         if (MemoryOn && !string.IsNullOrEmpty(_livePendingUser))
         {
@@ -763,19 +764,54 @@ public class AvatarBrain : MonoBehaviour
     /// <summary>You typed instead of talking.</summary>
     public void SubmitText(string text)
     {
-        if (string.IsNullOrWhiteSpace(text) || _state == State.Error) return;
-        text = text.Trim();
-        if (LiveActive)
+        if (string.IsNullOrWhiteSpace(text))
+            return;
+
+        if (_state == State.Error)
         {
-            if (live == null || !live.Connected) return;
-            live.SendText(text);
-            OnLiveUser(text);
+            Debug.LogError("[AvatarKit] Cannot send: Returned Error.");
             return;
         }
-        if (_state == State.Thinking || _state == State.Recording) return;   // one turn at a time
-        if (voice != null && voice.isPlaying) voice.Stop();
+
+        text = text.Trim();
+
+        if (LiveActive)
+        {
+            if (live == null)
+            {
+                Debug.LogError("[AvatarKit] AvatarLive component is missing.");
+                return;
+            }
+
+            if (!live.Connected)
+            {
+                Debug.LogWarning("[AvatarKit] Live connection is not ready yet.");
+                return;
+            }
+
+            Debug.Log("[AvatarKit] Sending text through Live: " + text);
+
+            live.SendText(text);
+
+            _lastUser = text;
+
+            if (textInputField != null) {SetInputFieldText(text);}
+
+            return;
+        }
+
+        if (_state == State.Thinking || _state == State.Recording)
+        {
+            Debug.LogWarning("[AvatarKit] Already processing a message.");
+            return;
+        }
+
+        if (voice != null && voice.isPlaying)
+            voice.Stop();
+
         _state = State.Thinking;
         _status = "thinking...";
+
         StartCoroutine(RunTurnFromText(text));
     }
 
@@ -818,7 +854,7 @@ public class AvatarBrain : MonoBehaviour
     void OpenPhoneKeyboard()
     {
         if (!TouchScreenKeyboard.isSupported || _phoneKeys != null) return;
-        _phoneKeys = TouchScreenKeyboard.Open(_typed, TouchScreenKeyboardType.Default, true, false, false, false, look.typeHint);
+        _phoneKeys = TouchScreenKeyboard.Open(_typed, TouchScreenKeyboardType.Default, true, false, false, false, phoneKeyboardPlaceholder);    
     }
 
     void UpdatePhoneKeyboard()
@@ -829,15 +865,6 @@ public class AvatarBrain : MonoBehaviour
         else if (_phoneKeys.status != TouchScreenKeyboard.Status.Visible) { _phoneKeys = null; _typed = ""; }
     }
 
-    void OnDestroy()
-    {
-#if ENABLE_INPUT_SYSTEM
-        if (_keysHooked != null) { _keysHooked.onTextInput -= OnTypedChar; _keysHooked = null; }
-#endif
-        if (actions != null) actions.FactsChanged -= OnFactsChanged;
-        FreeStyles();
-    }
-
     void Fail(string msg)
     {
         Debug.LogError("[AvatarKit] " + msg);
@@ -845,316 +872,67 @@ public class AvatarBrain : MonoBehaviour
         _state = State.Error;
     }
 
-    // ================================================================ presses
-
-    // PRESSES ARE READ HERE, NOT IN OnGUI. On a phone, and in Unity's Device
-    // Simulator, a press arrives as a touch and an OnGUI button never hears
-    // it -- the button draws, and is deaf. AvatarKit 1's talk button had this
-    // fault. So OnGUI only DRAWS; the rectangles it drew are tested here.
-    Rect _talkCard, _textCard, _modeRect, _talkButton, _boxRect, _sendRect;
-
-    float UiScale
+    public void SendCanvasText()
     {
-        get
+        if (textInputField == null) {return;}
+
+        string message = textInputField.text.Trim();
+
+        if (string.IsNullOrWhiteSpace(message)) {return;}
+
+        // Messages typed use Three Calls
+        talkEngine = TalkEngine.ThreeCalls;
+        ChooseMode(ChatMode.Text);
+
+        SetInputFieldText("");
+
+        Debug.Log("[Canvas UI] Sending Three Calls text: " + message);
+
+        SubmitText(message);
+    }
+    private void OnTextFieldChanged(string value)
+    {
+        if (settingInputFromCode) {return;}
+        if (textInputField == null || !textInputField.isFocused) {return;}
+
+        if (string.IsNullOrWhiteSpace(value)) {return;}
+
+        talkEngine = TalkEngine.ThreeCalls;
+        ChooseMode(ChatMode.Text);
+    }
+
+    private void SetInputFieldText(string value)
+    {
+        if (textInputField == null) {return;}
+
+        settingInputFromCode = true;
+        textInputField.text = value;
+        settingInputFromCode = false;
+    }
+
+    void DisplayNPCReply(string reply)
+    {
+        if (string.IsNullOrWhiteSpace(reply)) {return;}
+
+        string cleanReply = System.Text.RegularExpressions.Regex.Replace(reply, @"\[[^\]]*\]", "").Trim();
+        _lastReply = cleanReply;
+
+        if (npcResponseText != null)
         {
-            float s = Mathf.Max(0.1f, look.size);
-            if (look.growOnPhones && Screen.dpi > 0f) s *= Mathf.Clamp(Screen.dpi / 160f, 1f, 3f);
-            return s;
+            npcResponseText.text = cleanReply;
+            npcResponseText.SetAllDirty();
         }
     }
 
-    /// <summary>The finger or the mouse, in the same units OnGUI draws in.</summary>
-    void ReadPointer(out Vector2 gui, out bool down, out bool held)
+    void UpdateSpeechBubbleVisibility()
     {
-        Vector2 pos = Vector2.zero; down = false; held = false;
-#if ENABLE_INPUT_SYSTEM
-        var touch = UnityEngine.InputSystem.Touchscreen.current;
-        var mouse = UnityEngine.InputSystem.Mouse.current;
-        if (touch != null && (touch.primaryTouch.press.isPressed || touch.primaryTouch.press.wasPressedThisFrame))
-        {
-            pos = touch.primaryTouch.position.ReadValue();
-            down = touch.primaryTouch.press.wasPressedThisFrame;
-            held = true;
-        }
-        else if (mouse != null && (mouse.leftButton.isPressed || mouse.leftButton.wasPressedThisFrame))
-        {
-            pos = mouse.position.ReadValue();
-            down = mouse.leftButton.wasPressedThisFrame;
-            held = true;
-        }
-#elif ENABLE_LEGACY_INPUT_MANAGER
-        if (Input.GetMouseButton(0) || Input.GetMouseButtonDown(0))
-        {
-            pos = Input.mousePosition;
-            down = Input.GetMouseButtonDown(0);
-            held = true;
-        }
-#endif
-        float s = UiScale;
-        // input counts up from the bottom of the screen; OnGUI counts down from the top
-        gui = new Vector2(pos.x / s, (Screen.height - pos.y) / s);
-    }
+        if (npcSpeechPanel == null) {return;}
 
-    void OnPress(Vector2 at)
-    {
-        if (!showUI) return;
-        if (_mode == ChatMode.Ask)
-        {
-            if (_talkCard.Contains(at)) ChooseMode(ChatMode.Talk);
-            else if (_textCard.Contains(at)) ChooseMode(ChatMode.Text);
-            return;
-        }
-        if (allowModeSwitch && _modeRect.Contains(at))
-        {
-            ChooseMode(TextMode ? ChatMode.Talk : ChatMode.Text);
-            return;
-        }
-        if (TextMode)
-        {
-            if (_sendRect.Contains(at)) SendTyped();
-            else if (_boxRect.Contains(at)) { _typing = true; OpenPhoneKeyboard(); }
-            return;
-        }
-        if (_talkButton.Contains(at)) _buttonHeld = true;
-    }
+        bool avatarSpeaking = false;
 
-    // ================================================================= drawing
+        if (LiveActive && live != null) {avatarSpeaking = live.SheIsSpeaking;}
+        else if (voice != null) {avatarSpeaking = voice.isPlaying;}
 
-    GUIStyle _small, _box, _button, _card, _title, _chip, _input, _send, _you, _tick;
-    readonly List<Texture2D> _textures = new List<Texture2D>();
-    bool _stylesDirty = true;
-
-    void OnValidate() { _stylesDirty = true; }       // Inspector edits restyle the UI at once, even in Play
-
-    Texture2D Solid(Color c)
-    {
-        var t = new Texture2D(1, 1, TextureFormat.RGBA32, false) { hideFlags = HideFlags.HideAndDontSave };
-        t.SetPixel(0, 0, c);
-        t.Apply();
-        _textures.Add(t);
-        return t;
-    }
-
-    void FreeStyles()
-    {
-        foreach (var t in _textures) if (t != null) Destroy(t);
-        _textures.Clear();
-    }
-
-    GUIStyle Make(Color back, Color text, int size, TextAnchor align, bool wrap)
-    {
-        var s = new GUIStyle(GUI.skin.label)
-        {
-            font = look.font, fontSize = size, alignment = align, wordWrap = wrap, richText = true,
-            padding = new RectOffset(12, 12, 8, 8)
-        };
-        s.normal.textColor = text;
-        if (back.a > 0f) s.normal.background = Solid(back);
-        return s;
-    }
-
-    void BuildStyles()
-    {
-        FreeStyles();
-        int f = look.fontSize;
-        var clear = new Color(0, 0, 0, 0);
-        _small = Make(clear, look.faintTextColor, f - 1, TextAnchor.UpperLeft, true);
-        _small.padding = new RectOffset(0, 0, 0, 0);
-        _box = Make(look.replyBoxColor, look.replyTextColor, f + 3, TextAnchor.UpperLeft, true);
-        _button = Make(look.talkButtonColor, look.talkButtonTextColor, f, TextAnchor.MiddleCenter, false);
-        _card = Make(look.cardColor, look.cardTextColor, f + 1, TextAnchor.MiddleCenter, true);
-        _title = Make(clear, look.textColor, f + 8, TextAnchor.MiddleCenter, true);
-        _chip = Make(look.modeButtonColor, look.textColor, f - 2, TextAnchor.MiddleCenter, false);
-        _input = Make(look.textBoxColor, look.typedTextColor, f, TextAnchor.MiddleLeft, false);
-        _send = Make(look.sendButtonColor, look.textColor, f, TextAnchor.MiddleCenter, false);
-        _you = Make(clear, look.yourWordsColor, f - 1, TextAnchor.LowerRight, true);
-        _you.padding = new RectOffset(0, 0, 0, 0);
-        _tick = Make(clear, look.whichKeyColor, f - 3, TextAnchor.UpperRight, false);
-        _tick.padding = new RectOffset(0, 0, 0, 0);
-        _stylesDirty = false;
-    }
-
-    void OnGUI()
-    {
-        if (!showUI) return;
-        if (_stylesDirty || _small == null) BuildStyles();
-
-        float s = UiScale;
-        GUI.matrix = Matrix4x4.Scale(new Vector3(s, s, 1f));
-        float w = Screen.width / s, h = Screen.height / s;
-        Rect safe = Screen.safeArea;                        // keep clear of a phone's notch
-        float top = (Screen.height - safe.yMax) / s + 14f;
-        float left = safe.x / s + 16f;
-        float bottom = h - safe.y / s - 20f;
-
-        if (_state == State.Error)
-        {
-            GUI.Label(new Rect(left, top, w - left * 2f, Mathf.Min(260f, h - top - 20f)), "Can't start:\n\n" + _status, _box);
-            return;
-        }
-
-        if (_mode == ChatMode.Ask) { DrawChooser(w, h, top); return; }
-
-        // --- top-left: status, then the mode button, then the notes panel
-        float y = top;
-        if (look.showStatus && !string.IsNullOrEmpty(_status))
-            GUI.Label(new Rect(left, y, w * 0.6f, 24f), _status, _small);
-        y += 26f;
-        if (allowModeSwitch)
-        {
-            _modeRect = new Rect(left, y, 210f, 34f);
-            GUI.Label(_modeRect, TextMode ? look.textModeLabel : look.talkModeLabel, _chip);
-            y += 42f;
-        }
-        else _modeRect = new Rect(0, 0, 0, 0);
-
-        DrawKnowledgePanel(left, y, w);
-        DrawTicker(w, top, left);
-
-        if (look.showMemoryCount && MemoryOn)
-            GUI.Label(new Rect(left, bottom - 4f, 260f, 22f),
-                      "memory: " + memory.MemoryLineCount + " lines" +
-                      (memory.IsUpdating ? " (updating...)" : ""), _small);
-
-        string who = persona != null ? persona.characterName : "Character";
-        float boxW = Mathf.Min(560f, w - left * 2f), boxX = (w - boxW) * 0.5f;
-
-        if (TextMode) { DrawTextMode(w, bottom, boxX, boxW, who); return; }
-
-        // --- Talk mode: the talk button, with the last lines above it
-        Vector2 bs = look.talkButtonSize;
-        _talkButton = new Rect((w - bs.x) * 0.5f, bottom - 24f - bs.y, bs.x, bs.y);
-        bool active = _state == State.Recording;
-        string label = LiveActive
-            ? (_state == State.Speaking ? look.liveSpeakingLabel : _state == State.Thinking ? look.thinkingLabel : look.liveIdleLabel)
-            : (_state == State.Recording ? look.listeningLabel
-             : _state == State.Thinking ? look.thinkingLabel
-             : _state == State.Speaking ? look.speakingLabel : look.idleLabel);
-        var prev = GUI.color;
-        if (active) GUI.color = look.talkButtonActiveColor * 1.6f;
-        GUI.Label(_talkButton, label, _button);
-        GUI.color = prev;
-
-        float above = _talkButton.y - 12f;
-        if (showReplyBox && !string.IsNullOrEmpty(_lastReply))
-        {
-            string text = who + ":  " + _lastReply;
-            float bh = Mathf.Min(_box.CalcHeight(new GUIContent(text), boxW), h * 0.35f);
-            GUI.Label(new Rect(boxX, above - bh, boxW, bh), text, _box);
-            above -= bh + 6f;
-        }
-        if (!string.IsNullOrEmpty(_lastUser))
-        {
-            string text = "you:  " + _lastUser;
-            float yh = Mathf.Min(_small.CalcHeight(new GUIContent(text), boxW), 60f);
-            GUI.Label(new Rect(boxX, above - yh, boxW, yh), text, _small);
-        }
-    }
-
-    void DrawChooser(float w, float h, float top)
-    {
-        var prev = GUI.color;
-        GUI.color = look.screenDim;
-        GUI.DrawTexture(new Rect(0, 0, w, h), Texture2D.whiteTexture);
-        GUI.color = prev;
-
-        float gap = 14f;
-        float cw = Mathf.Min(look.cardSize.x, (w - 32f - gap) * 0.5f), ch = look.cardSize.y;
-        float x0 = (w - (cw * 2f + gap)) * 0.5f, y0 = h * 0.5f - ch * 0.5f + 20f;
-        GUI.Label(new Rect(16f, y0 - 70f, w - 32f, 56f), look.chooserTitle, _title);
-
-        // side by side, never stacked: a press can not land on the wrong one
-        _talkCard = new Rect(x0, y0, cw, ch);
-        _textCard = new Rect(x0 + cw + gap, y0, cw, ch);
-        int big = look.fontSize + 10;
-        string talk = "<size=" + big + "><b>" + look.talkTitle + "</b></size>\n\n" +
-                      (_micMissing ? "No microphone found." : look.talkNote);
-        prev = GUI.color;
-        if (_micMissing) GUI.color = new Color(1f, 1f, 1f, 0.45f);
-        GUI.Label(_talkCard, talk, _card);
-        GUI.color = prev;
-        GUI.Label(_textCard, "<size=" + big + "><b>" + look.textTitle + "</b></size>\n\n" + look.textNote, _card);
-
-        if (look.showStatus && !string.IsNullOrEmpty(_status))
-            GUI.Label(new Rect(16f, y0 + ch + 14f, w - 32f, 40f), _status, _title);
-    }
-
-    void DrawTextMode(float w, float bottom, float boxX, float boxW, string who)
-    {
-        // --- the text box and Send
-        float bw = Mathf.Min(look.textBoxWidth, w - 32f - 74f);
-        _boxRect = new Rect((w - bw - 74f) * 0.5f, bottom - 24f - 40f, bw, 40f);
-        _sendRect = new Rect(_boxRect.xMax + 6f, _boxRect.y, 68f, 40f);
-        bool caret = _typing && (Time.unscaledTime % 1f) < 0.5f;
-        var prev = GUI.color;
-        if (_typed.Length == 0 && !_typing) GUI.color = new Color(1f, 1f, 1f, 0.55f);
-        GUI.Label(_boxRect, _typed.Length > 0 || _typing ? _typed + (caret ? "|" : "") : look.typeHint, _input);
-        GUI.color = prev;
-        GUI.Label(_sendRect, look.sendLabel, _send);
-
-        // --- what was said. With a speech bubble by her head, the bubble
-        //     shows her words and only yours are drawn here.
-        float above = _boxRect.y - 12f;
-        bool bubbleShows = bubble != null && bubble.isActiveAndEnabled && !showReplyBox;
-        if (!bubbleShows)
-        {
-            string hers = _state == State.Thinking ? ". . ." : _lastReply;
-            if (!string.IsNullOrEmpty(hers))
-            {
-                string text = who + ":  " + hers;
-                float bh = Mathf.Min(_box.CalcHeight(new GUIContent(text), boxW), Screen.height / UiScale * 0.4f);
-                GUI.Label(new Rect(boxX, above - bh, boxW, bh), text, _box);
-                above -= bh + 6f;
-            }
-        }
-        if (!string.IsNullOrEmpty(_lastUser))
-        {
-            float yh = Mathf.Min(_you.CalcHeight(new GUIContent(_lastUser), boxW), 70f);
-            GUI.Label(new Rect(boxX, above - yh, boxW, yh), _lastUser, _you);
-        }
-    }
-
-    /// <summary>The retrieval instrumentation: WHICH chunks answered the last
-    /// question, and how confidently. This panel is the whole A/B demo.</summary>
-    void DrawKnowledgePanel(float left, float y, float w)
-    {
-        if (!showKnowledgePanel || persona == null || !persona.useKnowledge || _retrieved == null) return;
-        GUI.Label(new Rect(left, y, w - left * 2f, 24f), "notes retrieved for: \"" + _lastUser + "\"", _small);
-        y += 24f;
-        foreach (var c in _retrieved)
-        {
-            string first = c.text.Trim();
-            int nl = first.IndexOf('\n');
-            if (nl > 0) first = first.Substring(0, nl);
-            if (first.Length > 90) first = first.Substring(0, 90) + "...";
-            GUI.Label(new Rect(left + 12f, y, w - left * 2f - 12f, 24f),
-                      "[" + c.source + "  " + c.score.ToString("0.00") + "]  " + first, _small);
-            y += 22f;
-        }
-    }
-
-    /// <summary>Top-right corner: which key each call uses, as it happens.</summary>
-    void DrawTicker(float w, float top, float left)
-    {
-        if (!look.showWhichKey) return;
-        float now = Time.realtimeSinceStartup;
-        var rect = new Rect(left, top, w - left * 2f, 20f);
-        var prev = GUI.color;
-        if (!string.IsNullOrEmpty(AvatarTicker.Live))
-        {
-            GUI.color = look.liveLineColor * 1.2f;
-            GUI.Label(rect, "● " + AvatarTicker.Live, _tick);
-            rect.y += 19f;
-        }
-        var recent = AvatarTicker.Recent;
-        for (int i = recent.Count - 1; i >= 0; i--)
-        {
-            float a = 1f - Mathf.Clamp01((now - recent[i].at - 4f) / 2f);      // hold 4 s, fade over 2
-            if (a <= 0.01f) continue;
-            GUI.color = new Color(1f, 1f, 1f, a);
-            GUI.Label(rect, recent[i].who + "  -  " + recent[i].what, _tick);
-            rect.y += 18f;
-        }
-        GUI.color = prev;
+        npcSpeechPanel.SetActive(avatarSpeaking);
     }
 }
