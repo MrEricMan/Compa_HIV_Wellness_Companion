@@ -61,12 +61,12 @@ MonoBehaviour:
   - JamiiRoom
   - AdelinaRoom
   - PacoRoom
-  trainScenes:
-  - BubblePopMinigameScene
-  minigameScenes:
   - MiniGameThree
   - MiniGameFour
   - MiniGameFive
+  trainScenes:
+  - BubblePopMinigameScene
+  minigameScenes: []
   parkScenes:
   - PotluckParkScene
   ownMusicScenes:

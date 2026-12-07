@@ -102,10 +102,18 @@ public class GameAudioManager : MonoBehaviour
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
     private static void Boot()
     {
+        // Re-create the manager after any scene load if something destroyed it.
+        SceneManager.sceneLoaded -= EnsureExists;
+        SceneManager.sceneLoaded += EnsureExists;
         if (Instance != null) return;
         var prefab = Resources.Load<GameAudioManager>("GameAudioManager");
         if (prefab != null) Instantiate(prefab);
         else Debug.LogWarning("GameAudioManager prefab not found at Assets/Resources/GameAudioManager.prefab - no music or SFX.");
+    }
+
+    private static void EnsureExists(Scene scene, LoadSceneMode mode)
+    {
+        if (Instance == null) Boot();
     }
 
     private void Awake()
@@ -247,7 +255,9 @@ public class GameAudioManager : MonoBehaviour
     /// <summary>Plays a sound effect once.</summary>
     public static void Play(Sfx sfx)
     {
+        if (Instance == null) Boot();
         if (Instance != null) Instance.PlayInternal(sfx);
+        else Debug.LogWarning("GameAudioManager missing - cannot play " + sfx);
     }
 
     /// <summary>Starts a looping sound effect (e.g. the train chugging). Does nothing if it already loops.</summary>
@@ -299,7 +309,9 @@ public class GameAudioManager : MonoBehaviour
     private void PlayInternal(Sfx sfx)
     {
         var clip = Pick(sfx);
-        if (clip == null) return;
+        if (clip == null) { Debug.LogWarning("GameAudioManager: no clip assigned for " + sfx); return; }
+        if (_sfxSource == null) _sfxSource = MakeSource("SFX", false);
+        if (!_sfxSource.enabled) _sfxSource.enabled = true;
         _sfxSource.pitch = 1f + UnityEngine.Random.Range(-pitchVariation, pitchVariation);
         _sfxSource.PlayOneShot(clip, SfxScale);
     }
