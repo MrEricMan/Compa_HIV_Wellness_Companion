@@ -144,6 +144,7 @@ public class TrainMinigameController : MonoBehaviour
     private void Start() { RestartGame(); }
     private void OnDestroy()
     {
+        GameAudioManager.StopLoop(Sfx.TrainChug);
         _pointAction.performed -= OnPointerMoved;
         _pressAction.performed -= OnPointerPressed;
         _pointAction.Dispose();
@@ -160,6 +161,7 @@ public class TrainMinigameController : MonoBehaviour
         _spawnElapsed = 0f; _inactivityElapsed = 0f; _fireCooldown = 0f;
         HasEnded = false; HasWon = false; _paused = false; _shootRequested = false;
         _resultPanel.SetActive(false);
+        GameAudioManager.StartLoop(Sfx.TrainChug);
         if (_pausePanel != null) _pausePanel.SetActive(false);
         for (int i = 0; i < _passingObjects.Length; i++) _passingObjects[i].position = _sceneryPositions[i];
         if (_trackScroller != null) _trackScroller.ResetTrack();
@@ -285,6 +287,7 @@ public class TrainMinigameController : MonoBehaviour
         }
         foreach (int cell in visited) RemoveCell(cell);
         if (_popSound != null) _effectsSource.PlayOneShot(_popSound);
+        else GameAudioManager.Play(Sfx.Goop);
         _inactivityElapsed = 0f;
         // One connected hit can finish only the current round.
         int previousPops = _roundPops;
@@ -292,8 +295,11 @@ public class TrainMinigameController : MonoBehaviour
         int quota = _rounds[_roundIndex].popQuota;
         if (_roundPops >= quota)
         {
-            if (previousPops < quota && _roundCompleteSound != null)
-                _effectsSource.PlayOneShot(_roundCompleteSound);
+            if (previousPops < quota)
+            {
+                if (_roundCompleteSound != null) _effectsSource.PlayOneShot(_roundCompleteSound);
+                else GameAudioManager.Play(Sfx.TrainHiss);
+            }
             if (_roundIndex == _rounds.Length - 1)
             {
                 // Keep the earned quota while the player clears the remaining bubbles.
@@ -328,6 +334,9 @@ public class TrainMinigameController : MonoBehaviour
     private void EndGame(bool won)
     {
         HasEnded = true; HasWon = won; _shootRequested = false;
+        GameAudioManager.StopLoop(Sfx.TrainChug);
+        GameAudioManager.Play(won ? Sfx.TrainBrake : Sfx.TrainCrash);
+        GameAudioManager.Play(won ? Sfx.TrainWin : Sfx.TrainLose);
         if (won) GameProgressManager.Instance.RecordWin(GameProgressManager.BubblePopTrainId);
         if (_aimLine != null) _aimLine.enabled = false;
         _resultText.text = won ? "Train stopped!\n\nKai agreed to join the potluck." : "Track ended — Try again";

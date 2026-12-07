@@ -49,6 +49,7 @@ public class RsvpScript : MonoBehaviour
         { Debug.LogWarning("RSVP: invalid row index.", this); return; }
         SetTextAlpha(textObjects[index], 1f);
         if (foodImages[index] != null) foodImages[index].color = unlockedColor;
+        GameAudioManager.Play(Sfx.Rsvp);
     }
     private void SetTextAlpha(Component target, float alpha)
     {

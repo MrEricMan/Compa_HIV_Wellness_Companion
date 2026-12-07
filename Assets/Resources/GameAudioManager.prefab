@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4289455145649886049
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3965097889548382371}
+  - component: {fileID: 4903978234522195971}
+  m_Layer: 0
+  m_Name: GameAudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3965097889548382371
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4289455145649886049}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4903978234522195971
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4289455145649886049}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb3682c9bf210d54287c12af52eaccd2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameAudioManager
+  lobbyMusic: {fileID: 8300000, guid: 77601d74fd6732e4fb3e4a4a2b344bd4, type: 3}
+  lobbyMusicMuffled: {fileID: 8300000, guid: 2f8a88e3ef9fe2441808a1f9cf46da67, type: 3}
+  trainMusic: {fileID: 8300000, guid: 5be699b2b5d26194e9f15ef0db9557ae, type: 3}
+  minigameMusic: {fileID: 8300000, guid: 40cb02303401c1640ac3d80d49f904a8, type: 3}
+  parkAmbience: {fileID: 8300000, guid: 42ec2c8704d10fc4e86528158ad6f279, type: 3}
+  fadeSeconds: 1.5
+  lobbyScenes:
+  - LobbyScene
+  muffledScenes:
+  - Elevator
+  - NPCInteractionScene
+  - InteractionPrototype
+  - PlayerRoom
+  - ElenaRoom
+  - JamiiRoom
+  - AdelinaRoom
+  - PacoRoom
+  trainScenes:
+  - BubblePopMinigameScene
+  minigameScenes:
+  - MiniGameThree
+  - MiniGameFour
+  - MiniGameFive
+  parkScenes:
+  - PotluckParkScene
+  ownMusicScenes:
+  - MainMenu
+  - MinigameTwo
+  elevatorScene: Elevator
+  buttonClicks:
+  - {fileID: 8300000, guid: 33aeff4b87e1e5244a072f4573578809, type: 3}
+  - {fileID: 8300000, guid: 7a22edd9a32cde248b82f0e301fb729b, type: 3}
+  elevatorButton: {fileID: 8300000, guid: c41cbb88fc9a21d449821f3837116417, type: 3}
+  elevatorBeep: {fileID: 8300000, guid: 6397545437ef4bc4a9bb8a1304bd4169, type: 3}
+  elevatorClose: {fileID: 8300000, guid: 2cd0e404fbe1fa24dbd001c6279e95db, type: 3}
+  elevatorUp: {fileID: 8300000, guid: e7340376329dc654daf2c0739b05576d, type: 3}
+  elevatorDown: {fileID: 8300000, guid: 6204802267086a846a1dc84df239b454, type: 3}
+  rsvp: {fileID: 8300000, guid: afa0685d2c727ce43bcde0905e7ff625, type: 3}
+  needleDrop: {fileID: 8300000, guid: 14574522aea5890419e6a72a0f7a5bab, type: 3}
+  recordCrackle: {fileID: 8300000, guid: 7bd49607691bcf0459ec778669398459, type: 3}
+  volUpShort: {fileID: 8300000, guid: 22f2ca5a74792bb469d77ed419f76e37, type: 3}
+  volUpLong: {fileID: 8300000, guid: c05f9be907ebe894692934a7cd7bd2a1, type: 3}
+  volDownShort: {fileID: 8300000, guid: f27cacabd5add874191f756ada659aaf, type: 3}
+  volDownLong: {fileID: 8300000, guid: 61e290fd88c010148badcab229764fd5, type: 3}
+  trainBrake: {fileID: 8300000, guid: 7667614bc1ce4e74aadc7779867d9e1c, type: 3}
+  trainChug: {fileID: 8300000, guid: 00c8b799ee110a94e82b7bd64b08af6f, type: 3}
+  trainCrash: {fileID: 8300000, guid: 4a9b117f89b521d47a9c65c1b94be226, type: 3}
+  trainHiss: {fileID: 8300000, guid: bdf7d6a7e60eb9542bc4ca886dbb4c73, type: 3}
+  trainWin: {fileID: 8300000, guid: 7f48de0c09b8d5541821e071bfa84b51, type: 3}
+  trainLose: {fileID: 8300000, guid: 4df091fc405fb7d4d8bc9bcdcc42e4c9, type: 3}
+  goops:
+  - {fileID: 8300000, guid: e3182244bbe45eb41b44652cba280ea0, type: 3}
+  - {fileID: 8300000, guid: 4f46cf385fa4f9641bb553cb327a0e28, type: 3}
+  - {fileID: 8300000, guid: f91e16c7fefd16f4da8a85e15964b19e, type: 3}
+  bubblePops:
+  - {fileID: 8300000, guid: 101949de550b1ea4cbe11eeba7ea7cc8, type: 3}
+  - {fileID: 8300000, guid: c89eace9766850e4682bfd1854493d12, type: 3}
+  pitchVariation: 0.06

@@ -80,6 +80,9 @@ public class MinigameTwo : MonoBehaviour
             audioSource.volume = 0.5f;
         }
 
+        GameAudioManager.Play(Sfx.NeedleDrop);
+        GameAudioManager.StartLoop(Sfx.RecordCrackle);
+
         timeRemaining = totalDuration;
         gameRunning = true;
 
@@ -95,6 +98,7 @@ public class MinigameTwo : MonoBehaviour
         gameRunning = false;
 
         StopHandPrompt();
+        GameAudioManager.StopLoop(Sfx.RecordCrackle);
 
         if (audioSource != null) {audioSource.Stop();}
         if (winScreen != null) {winScreen.SetActive(won);}
@@ -203,6 +207,7 @@ public class MinigameTwo : MonoBehaviour
         if (!gameRunning || audioSource == null) {return;}
 
         audioSource.volume = Mathf.Clamp01(audioSource.volume - 0.01f);
+        GameAudioManager.Play(Sfx.VolDownShort);
 
         UpdateVolumeUI();
     }
@@ -251,6 +256,7 @@ public class MinigameTwo : MonoBehaviour
 
             yield return StartCoroutine(MoveHand(buttonPosition, hiddenPosition, slideDuration));
             volumeUp = true;
+            GameAudioManager.Play(Sfx.VolUpLong);
 
             yield return new WaitForSeconds(3f);
             volumeUp = false;

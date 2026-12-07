@@ -45,6 +45,7 @@ public class BubblePopBubbles : MonoBehaviour
         {
             AudioSource.PlayClipAtPoint(popSound, transform.position);
         }
+        else GameAudioManager.Play(Sfx.BubblePop);
 
         Queue<BubblePopBubbles> bubblesToCheck = new Queue<BubblePopBubbles>();
         HashSet<BubblePopBubbles> connectedBubbles = new HashSet<BubblePopBubbles>();
