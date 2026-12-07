@@ -829,10 +829,10 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1.7049, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 737084541}
   - {fileID: 1456174290}
   - {fileID: 2003815143}
   - {fileID: 1173598021}
+  - {fileID: 737084541}
   - {fileID: 1783482457}
   - {fileID: 2063109769}
   - {fileID: 848554414}
@@ -3059,14 +3059,10 @@ MonoBehaviour:
   volumePanel: {fileID: 1456174289}
   placeholderScreen: {fileID: 1783482456}
   slider: {fileID: 2099362442}
-  fill: {fileID: 2015383255}
   audioSource: {fileID: 88530208}
   volumeText: {fileID: 924466684}
   targetVolume: 160
   volumeIncreaseSpeed: 0.1
-  volumePerPixel: 0.002
-  clampDirection: 0
-  allowedDirection: -1
   totalDuration: 60
   timerTextPLACEHOLDER: {fileID: 1173598022}
   volumeThreshold: 80
@@ -3076,7 +3072,6 @@ MonoBehaviour:
   minWaitTime: 3
   maxWaitTime: 10
   slideDuration: 0.5
-  handOffset: {x: 0, y: 0}
   startButton: {fileID: 458385306}
   winScreen: {fileID: 848554413}
   gameOverScreen: {fileID: 2063109768}
