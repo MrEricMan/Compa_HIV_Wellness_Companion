@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52d6532c84dfce044a2f5975a327e02f, type: 3}
+  m_Name: MinigameExplanations
+  m_EditorClassIdentifier: Assembly-CSharp::MinigameExplanations
+  _entries:
+  - id: BubblePopTrain
+    titleEnglish: Train
+    titleSpanish: Tren
+    english: Slowing the train represents how HIV treatment helps stop the virus
+      from multiplying and protects the immune system. Removing the goop represents
+      lowering viral load, which is the amount of HIV in the blood. Unlike clearing
+      every piece of goop in the game, treatment does not remove HIV completely.
+      Ongoing treatment can keep HIV controlled and help people live long, healthy
+      lives.
+    spanish: "Reducir la velocidad del tren representa c\xF3mo el tratamiento del
+      VIH ayuda a impedir que el virus se multiplique y protege el sistema inmunitario.
+      Quitar la sustancia pegajosa representa reducir la carga viral, que es la cantidad
+      de VIH en la sangre. A diferencia de eliminar toda la sustancia pegajosa en
+      el juego, el tratamiento no elimina el VIH por completo. Mantener el tratamiento
+      puede controlar el VIH y ayudar a las personas a vivir una vida larga y saludable."
+    sourceUrl: https://www.hiv.gov/hiv-basics/staying-in-hiv-care/hiv-treatment/hiv-treatment-overview
+  - id: RecordPlayer
+    titleEnglish: Record player
+    titleSpanish: Tocadiscos
+    english: "The music keeps playing even when you can\u2019t hear it next door.
+      Similarly, HIV remains in the body even when treatment lowers viral load to
+      an undetectable level. People who achieve and maintain an undetectable viral
+      load do not transmit HIV through sex. This is called Undetectable = Untransmittable,
+      or U=U. Taking treatment as prescribed and getting regular viral load tests
+      help people maintain and confirm that control."
+    spanish: "La m\xFAsica sigue sonando aunque no se escuche en el departamento
+      de al lado. Del mismo modo, el VIH permanece en el cuerpo incluso cuando el
+      tratamiento reduce la carga viral a un nivel indetectable. Las personas que
+      alcanzan y mantienen una carga viral indetectable no transmiten el VIH por
+      v\xEDa sexual. Esto se llama Indetectable = Intransmisible, o I=I (U=U en ingl\xE9s).
+      Tomar el tratamiento seg\xFAn las indicaciones y hacerse pruebas de carga viral
+      con regularidad ayuda a mantener y confirmar ese control."
+    sourceUrl: https://www.cdc.gov/hiv/treatment/
+  - id: JamiiInvited
+    titleEnglish: HIV and AIDS
+    titleSpanish: VIH y sida
+    english: Helping Jamii shows why asking questions and checking reliable information
+      matters. HIV is a virus that attacks the immune system, while AIDS is the most
+      advanced stage of HIV infection. Having HIV does not automatically mean someone
+      has AIDS. Effective treatment can prevent that progression, and learning the
+      difference helps us correct misinformation.
+    spanish: "Ayudar a Jamii muestra por qu\xE9 es importante hacer preguntas y consultar
+      informaci\xF3n confiable. El VIH es un virus que ataca el sistema inmunitario,
+      mientras que el sida es la etapa m\xE1s avanzada de la infecci\xF3n por VIH.
+      Tener VIH no significa autom\xE1ticamente que alguien tenga sida. Un tratamiento
+      eficaz puede prevenir esa progresi\xF3n, y conocer la diferencia nos ayuda
+      a corregir la informaci\xF3n err\xF3nea."
+    sourceUrl: https://hivinfo.nih.gov/understanding-hiv/fact-sheets/hiv-and-aids-basics
+  - id: AdelinaInvited
+    titleEnglish: Listening and support
+    titleSpanish: Escuchar y apoyar
+    english: "Abue Lili\u2019s story explores how uncertainty about HIV can make
+      family conversations difficult. You helped her practice listening and reaching
+      out instead of letting uncertainty keep her distant. Supporting someone affected
+      by HIV can begin with listening without judgment, and asking what support they
+      want. You don\u2019t need every answer to show someone that you care."
+    spanish: "La historia de Abue Lili explora c\xF3mo la incertidumbre sobre el
+      VIH puede dificultar las conversaciones familiares. La ayudaste a practicar
+      c\xF3mo escuchar y acercarse a su hija, en lugar de dejar que la incertidumbre
+      las mantuviera distanciadas. Apoyar a alguien afectado por el VIH puede empezar
+      por escuchar sin juzgar y preguntar qu\xE9 apoyo desea. No necesitas tener
+      todas las respuestas para demostrarle a alguien que te importa."
+    sourceUrl: https://www.hiv.gov/hiv-basics/overview/making-a-difference/supporting-someone-living-with-hiv
+  - id: PacoInvited
+    titleEnglish: Healthy conversations
+    titleSpanish: Conversaciones saludables
+    english: "Paco and Compa\u2019s disagreement shows how assumptions and unspoken
+      feelings can keep people apart. Paco recognizes that he can approach his relationship
+      differently by asking whether his partner is comfortable talking about HIV
+      and listening to her experience. Healthy HIV conversations involve expressing
+      questions respectfully, and making room for both people to speak."
+    spanish: "El desacuerdo entre Paco y Compa muestra c\xF3mo las suposiciones y
+      los sentimientos que no se expresan pueden distanciar a las personas. Paco
+      reconoce que puede abordar su relaci\xF3n de otra manera: preguntando si su
+      pareja se siente c\xF3moda hablando del VIH y escuchando su experiencia. Las
+      conversaciones saludables sobre el VIH implican expresar las dudas con respeto
+      y dar espacio para que ambas personas hablen."
+    sourceUrl: https://www.cdc.gov/stophivtogether/talk-hiv/

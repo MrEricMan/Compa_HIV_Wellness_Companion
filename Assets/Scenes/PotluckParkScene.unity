@@ -1930,10 +1930,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PotluckManager
   requiredIds:
   - BubblePopTrain
+  - RecordPlayer
   - JamiiInvited
+  - AdelinaInvited
+  - PacoInvited
   mapScene: APTCenterScene
   endScene: PotluckEndScene
-  autoStartEnding: 1
+  autoStartEnding: 0
   delayBeforeEnding: 3
   testAllInvited: 0
 --- !u!4 &1728406990

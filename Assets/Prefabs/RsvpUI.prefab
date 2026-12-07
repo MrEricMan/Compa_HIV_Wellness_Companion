@@ -557,7 +557,7 @@ GameObject:
   - component: {fileID: 3188301981386475}
   - component: {fileID: 8111116481653922485}
   m_Layer: 5
-  m_Name: Devin
+  m_Name: Adelina
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -610,9 +610,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '- Devin
-
-'
+  m_text: Adelina
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -888,7 +886,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: a3ef80138f9be3c4e8704966aa27ec34, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 32c529994dd94f145b201e0cf7ac5d22, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -1237,9 +1235,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '- Jamii
-
-'
+  m_text: Jamii
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1323,7 +1319,7 @@ GameObject:
   - component: {fileID: 5114959982768691223}
   - component: {fileID: 8459648830190101273}
   m_Layer: 5
-  m_Name: DevinFood
+  m_Name: AdelinaFood
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1376,9 +1372,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1b835af5f0907d343a0a360ebea93829, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 52818bd2aec7d0d4ba26cb309a591255, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1451,7 +1447,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 5ee48e813c8c1214ebd91c449f78e3b1, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 7fab959e314efb944a7c5fdd384cf39e, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -1473,7 +1469,7 @@ GameObject:
   - component: {fileID: 1855612515106771189}
   - component: {fileID: 949582065447289734}
   m_Layer: 5
-  m_Name: Agnes
+  m_Name: Paco
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1526,7 +1522,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '- Agnes'
+  m_text: Paco
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1990,6 +1986,20 @@ MonoBehaviour:
   - {fileID: 7615309457016677574}
   - {fileID: 5542475440098006013}
   - {fileID: 5211564883060839510}
+  minigameIds:
+  - 
+  - AdelinaInvited
+  - RecordPlayer
+  - BubblePopTrain
+  - JamiiInvited
+  - PacoInvited
+  _residents:
+  - {fileID: 0}
+  - {fileID: 11400000, guid: 3536bb4b96eabdb40aa4ae1e7d118807, type: 2}
+  - {fileID: 11400000, guid: a0a8d29f75e1c0d4da0f266741396266, type: 2}
+  - {fileID: 11400000, guid: 0c719976073cd624085eccaecb0b264e, type: 2}
+  - {fileID: 11400000, guid: 9728f094cfc70dd4aacc249e75149e2e, type: 2}
+  - {fileID: 11400000, guid: b6f5aa85aac57604ea4f5b34afa2fb92, type: 2}
 --- !u!1 &7190699452486066114
 GameObject:
   m_ObjectHideFlags: 0
@@ -2055,7 +2065,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 31c8522efce28c549bfc423750413308, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 536a42e0e5d6782498d9673feee10758, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -2261,7 +2271,7 @@ GameObject:
   - component: {fileID: 6152797852895480393}
   - component: {fileID: 5211564883060839510}
   m_Layer: 5
-  m_Name: AgnesFood
+  m_Name: PacoFood
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2314,7 +2324,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 2f18121233a4c8143bce1b8eb742f41b, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 56c9f8b097586644b92468b6dd7aa5ff, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -2507,7 +2517,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PotluckJoinButton
   requiredIds:
   - BubblePopTrain
+  - RecordPlayer
   - JamiiInvited
+  - AdelinaInvited
+  - PacoInvited
   parkScene: PotluckParkScene
   joinButton: {fileID: 7920089359840848261}
   shakeStrength: 8
@@ -2578,9 +2591,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '- Kai
-
-'
+  m_text: Kai
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2717,7 +2728,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '- Elena'
+  m_text: Elena
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
