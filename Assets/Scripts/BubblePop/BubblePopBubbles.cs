@@ -41,11 +41,8 @@ public class BubblePopBubbles : MonoBehaviour
             return;
         }
 
-        if (popSound != null)
-        {
-            AudioSource.PlayClipAtPoint(popSound, transform.position);
-        }
-        else GameAudioManager.Play(Sfx.BubblePop);
+        // Bubble pops use the goop sound effects (popSound is kept only so old scene data still loads).
+        GameAudioManager.Play(Sfx.Goop);
 
         Queue<BubblePopBubbles> bubblesToCheck = new Queue<BubblePopBubbles>();
         HashSet<BubblePopBubbles> connectedBubbles = new HashSet<BubblePopBubbles>();

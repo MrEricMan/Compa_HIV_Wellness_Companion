@@ -286,8 +286,7 @@ public class TrainMinigameController : MonoBehaviour
                 if (neighbor >= 0 && _cells[neighbor] != null && visited.Add(neighbor)) pending.Enqueue(neighbor);
         }
         foreach (int cell in visited) RemoveCell(cell);
-        if (_popSound != null) _effectsSource.PlayOneShot(_popSound);
-        else GameAudioManager.Play(Sfx.Goop);
+        GameAudioManager.Play(Sfx.Goop); // _popSound is kept only so old scene data still loads
         _inactivityElapsed = 0f;
         // One connected hit can finish only the current round.
         int previousPops = _roundPops;
