@@ -133,10 +133,12 @@ public class GameAudioManager : MonoBehaviour
 
         SceneManager.sceneLoaded += OnSceneLoaded;
         OnSceneLoaded(SceneManager.GetActiveScene(), LoadSceneMode.Single);
+        Log("AWAKE manager " + GetInstanceID());
     }
 
     private void OnDestroy()
     {
+        Log("DESTROYED manager " + GetInstanceID() + " (was instance: " + (Instance == this) + ")\n" + StackTraceUtility.ExtractStackTrace());
         if (Instance == this) { Instance = null; SceneManager.sceneLoaded -= OnSceneLoaded; }
     }
 
@@ -162,6 +164,7 @@ public class GameAudioManager : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
+        Log("SCENE LOADED " + scene.name + " " + mode);
         string name = scene.name;
 
         if (Contains(ownMusicScenes, name))
@@ -200,16 +203,40 @@ public class GameAudioManager : MonoBehaviour
         }
     }
 
+    // ---------------------------------------------------------------- debug log file
+    // Writes <persistentDataPath>/AudioDebug.log so audio problems can be diagnosed after the fact.
+    private static string _logPath;
+    private float _nextBeat;
+
+    public static void Log(string message)
+    {
+        try
+        {
+            if (_logPath == null) _logPath = System.IO.Path.Combine(Application.persistentDataPath, "AudioDebug.log");
+            System.IO.File.AppendAllText(_logPath, System.DateTime.Now.ToString("HH:mm:ss.fff") + " f" + Time.frameCount + " " + message + "\n");
+        }
+        catch { }
+    }
+
+    private string Snapshot()
+    {
+        return "scene=" + SceneManager.GetActiveScene().name + " ts=" + Time.timeScale + " lvol=" + AudioListener.volume + " lpause=" + AudioListener.pause
+            + " sfxPlaying=" + (_sfxSource != null && _sfxSource.isPlaying) + " listeners=" + Object.FindObjectsByType<AudioListener>(FindObjectsSortMode.None).Length
+            + " eventSystems=" + Object.FindObjectsByType<EventSystem>(FindObjectsSortMode.None).Length
+            + " mouse=" + (Mouse.current != null);
+    }
+
     /// <summary>What the click detector did last (for debugging).</summary>
     public string DebugLastClick { get; private set; } = "none";
 
     private void Update()
     {
+        if (Time.unscaledTime >= _nextBeat) { _nextBeat = Time.unscaledTime + 2f; Log("beat " + Snapshot()); }
         // Music and click detection are isolated so a problem in one can never silence the other.
         try { UpdateMusic(); }
-        catch (System.Exception e) { Debug.LogException(e, this); }
+        catch (System.Exception e) { Log("MUSIC EXCEPTION " + e); Debug.LogException(e, this); }
         try { UpdateClickSfx(); }
-        catch (System.Exception e) { DebugLastClick = "error: " + e.Message; Debug.LogException(e, this); }
+        catch (System.Exception e) { DebugLastClick = "error: " + e.Message; Log("CLICK EXCEPTION " + e); Debug.LogException(e, this); }
     }
 
     private void UpdateMusic()
@@ -319,6 +346,7 @@ public class GameAudioManager : MonoBehaviour
         if (clip == null) { Debug.LogWarning("GameAudioManager: no clip assigned for " + sfx); return; }
         if (_sfxSource == null) _sfxSource = MakeSource("SFX", false);
         if (!_sfxSource.enabled) _sfxSource.enabled = true;
+        Log("PLAY " + sfx + " clip=" + clip.name + " " + Snapshot());
         _sfxSource.pitch = 1f + UnityEngine.Random.Range(-pitchVariation, pitchVariation);
         _sfxSource.PlayOneShot(clip, SfxScale);
     }
@@ -381,6 +409,7 @@ public class GameAudioManager : MonoBehaviour
         if (!pressed && touch != null && touch.primaryTouch.press.wasPressedThisFrame) { pressed = true; position = touch.primaryTouch.position.ReadValue(); }
         if (!pressed && PointerInput.PressedThisFrame) { pressed = true; position = PointerInput.Position; }
         if (!pressed) return;
+        Log("PRESS at " + position);
 
         var system = EventSystem.current;
         if (system == null) system = Object.FindFirstObjectByType<EventSystem>();
@@ -403,5 +432,6 @@ public class GameAudioManager : MonoBehaviour
             if (hit.gameObject.GetComponentInParent<Selectable>() != null) { DebugLastClick = "blocked by " + hit.gameObject.name; return; }
         }
         DebugLastClick = "press hit " + _hits.Count + " ui objects, none a button";
+        Log(DebugLastClick);
     }
 }
