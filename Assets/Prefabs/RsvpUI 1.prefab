@@ -1062,7 +1062,7 @@ MonoBehaviour:
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
   m_DynamicPixelsPerUnit: 1
-  m_PresetInfoIsWorld: 0
+  m_PresetInfoIsWorld: 1
 --- !u!114 &5048975665313022645
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1667,7 +1667,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '- Valentine
+  m_text: 'Valentine
 
 '
   m_isRightToLeft: 0
@@ -1991,6 +1991,7 @@ RectTransform:
   - {fileID: 6357819414320436851}
   - {fileID: 4454696584549803507}
   - {fileID: 8941388450706259972}
+  - {fileID: 3972480032206951104}
   m_Father: {fileID: 1162424261616486656}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
