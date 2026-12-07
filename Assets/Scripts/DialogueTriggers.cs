@@ -131,6 +131,12 @@ public class DialogueTriggers : MonoBehaviour
         if (IsSource && _progress != null) _progress.DayChanged -= OnDayChanged;
     }
 
+    /// <summary>True while this NPC's conversation panel is showing (switches the sprite animation to talking).</summary>
+    public bool IsConversationOpen
+    {
+        get { var s = Source; return s != null && s.dialogueCanvas != null && s.dialogueCanvas.activeInHierarchy; }
+    }
+
     public void ExitButton()
     {
         Source.CloseConversation();

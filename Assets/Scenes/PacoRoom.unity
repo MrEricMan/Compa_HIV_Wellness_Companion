@@ -1915,6 +1915,7 @@ GameObject:
   - component: {fileID: 960020813}
   - component: {fileID: 960020812}
   - component: {fileID: 960020816}
+  - component: {fileID: 960020817}
   m_Layer: 5
   m_Name: PlayerButton
   m_TagString: Untagged
@@ -1940,7 +1941,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: -224, y: -42.86}
-  m_SizeDelta: {x: 209.29, y: 222.3716}
+  m_SizeDelta: {x: 296.49545, y: 222.3716}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &960020812
 MonoBehaviour:
@@ -2142,6 +2143,59 @@ MonoBehaviour:
   _isActivity: 0
   _navigationButton: {fileID: 0}
   _statusText: {fileID: 0}
+--- !u!114 &960020817
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 960020810}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e04c64ddc78b9f6419fe754def2c6800, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NpcSpriteAnimator
+  _idleFrames:
+  - {fileID: -1092105223, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 842510705, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: -1020813858, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  _talkFrames:
+  - {fileID: -1644801425, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 1499887481, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 634527970, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 89365249, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 673618880, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 2057637840, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: -565693834, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: -1345218666, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 1736119601, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 597544452, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 1141122863, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 814002644, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: -1230349968, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 1248747064, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 1797154999, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 1371973275, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 1970257448, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 190156656, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: -881265223, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 1589343272, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 2091182060, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 315632306, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 2061821995, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: -1400887404, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: -321272703, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 208688733, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 945614046, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: -1801940248, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: -618507357, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: -2064946209, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: -214617269, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: 77863563, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  - {fileID: -1341176408, guid: 74893fb7588a63441af54cf87f40f1a8, type: 3}
+  _idleFps: 3
+  _talkFps: 12
+  _dialogue: {fileID: 0}
 --- !u!1 &1168768528
 GameObject:
   m_ObjectHideFlags: 0
