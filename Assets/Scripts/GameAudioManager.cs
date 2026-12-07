@@ -131,13 +131,33 @@ public class GameAudioManager : MonoBehaviour
         _lobbySource.clip = lobbyMusic;
         _muffledSource.clip = lobbyMusicMuffled;
 
+        _pressAction = new UnityEngine.InputSystem.InputAction("AudioClick", UnityEngine.InputSystem.InputActionType.PassThrough);
+        _pressAction.AddBinding("<Mouse>/leftButton");
+        _pressAction.AddBinding("<Touchscreen>/touch*/press");
+        _pressAction.performed += OnPressAction;
+        _pressAction.Enable();
+
         SceneManager.sceneLoaded += OnSceneLoaded;
         OnSceneLoaded(SceneManager.GetActiveScene(), LoadSceneMode.Single);
         Log("AWAKE manager " + GetInstanceID());
     }
 
+    private UnityEngine.InputSystem.InputAction _pressAction;
+    private bool _pressQueued;
+    private Vector2 _pressPos;
+
+    private void OnPressAction(UnityEngine.InputSystem.InputAction.CallbackContext c)
+    {
+        if (!c.ReadValueAsButton()) return;
+        if (c.control.parent is UnityEngine.InputSystem.Controls.TouchControl tc) _pressPos = tc.position.ReadValue();
+        else if (c.control.device is Mouse m) _pressPos = m.position.ReadValue();
+        else return;
+        _pressQueued = true;
+    }
+
     private void OnDestroy()
     {
+        if (_pressAction != null) { _pressAction.performed -= OnPressAction; _pressAction.Dispose(); }
         Log("DESTROYED manager " + GetInstanceID() + " (was instance: " + (Instance == this) + ")\n" + StackTraceUtility.ExtractStackTrace());
         if (Instance == this) { Instance = null; SceneManager.sceneLoaded -= OnSceneLoaded; }
     }
@@ -401,8 +421,9 @@ public class GameAudioManager : MonoBehaviour
     private void UpdateClickSfx()
     {
         // Read the mouse and touchscreen directly so a stale "last used pointer" can never hide a click.
-        bool pressed = false;
-        Vector2 position = default;
+        bool pressed = _pressQueued;
+        Vector2 position = _pressPos;
+        _pressQueued = false;
         var mouse = Mouse.current;
         if (mouse != null && mouse.leftButton.wasPressedThisFrame) { pressed = true; position = mouse.position.ReadValue(); }
         var touch = Touchscreen.current;
