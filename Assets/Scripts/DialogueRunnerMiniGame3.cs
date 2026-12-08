@@ -42,6 +42,8 @@ public class DialogueRunnerMiniGame3 : MonoBehaviour
 
     [Header("Objects")]
     [SerializeField] GameObject npcPanel;
+    [Tooltip("World-space room background, kept outside the screen-space Canvas.")]
+    [SerializeField] GameObject roomBackground;
     [SerializeField] GameObject compaButton;
     [SerializeField] GameObject compaRoomPanel;
     [SerializeField] GameObject choicePanel;
@@ -74,6 +76,7 @@ public class DialogueRunnerMiniGame3 : MonoBehaviour
     void Start()
     {
         npcPanel.SetActive(true);
+        if (roomBackground != null) roomBackground.SetActive(true);
         compaButton.SetActive(false);
         compaRoomPanel.SetActive(false);
         choicePanel.SetActive(false);
@@ -134,7 +137,7 @@ public class DialogueRunnerMiniGame3 : MonoBehaviour
         compaRoomPanel.SetActive(false);
         jamiiArrow.SetActive(true);    // arrow returns for the closing scene
         npcPanel.SetActive(true);
-        UseJamiiBubble();
+        if (roomBackground != null) roomBackground.SetActive(true);UseJamiiBubble();
         Play(stage3Lines, FinishMinigame);
     }
 

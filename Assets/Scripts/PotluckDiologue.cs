@@ -45,9 +45,21 @@ public class PotluckDiologue : MonoBehaviour
     [SerializeField] bool hideBubbleAtEnd = false;
     public UnityEvent onFinished;   // optional: show a button, panel, etc.
 
+    [Header("Ending screens")]
+    [SerializeField] GameObject endingScreenOne;
+    [SerializeField] GameObject endingScreenTwo;
+
     void OnEnable()
     {
+        if (endingScreenOne != null) endingScreenOne.SetActive(false);
+        if (endingScreenTwo != null) endingScreenTwo.SetActive(false);
         StartCoroutine(Run());
+    }
+
+    public void ShowEndingScreenTwo()
+    {
+        if (endingScreenOne != null) endingScreenOne.SetActive(false);
+        if (endingScreenTwo != null) endingScreenTwo.SetActive(true);
     }
 
     IEnumerator Run()
@@ -71,6 +83,7 @@ public class PotluckDiologue : MonoBehaviour
 
         yield return new WaitForSeconds(endDelay);
         if (hideBubbleAtEnd) bubbleImage.gameObject.SetActive(false);
+        if (endingScreenOne != null) endingScreenOne.SetActive(true);
         onFinished.Invoke();
     }
 
